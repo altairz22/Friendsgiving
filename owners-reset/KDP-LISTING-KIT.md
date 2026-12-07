@@ -67,12 +67,12 @@ About 2,700 characters including the formatting tags, under KDP's 4,000 limit. I
 ## 4. Keywords (7 slots, each under 50 characters)
 
 1. `small business planner for entrepreneurs`
-2. `business goal setting workbook`
-3. `annual business planning guide for owners`
-4. `year end business review and planning`
-5. `90 day business plan quarterly goals`
-6. `stress management for small business owners`
-7. `undated business planner start any time`
+2. `business goal setting workbook and planner`
+3. `annual strategic business plan worksheets`
+4. `increase profit pricing strategy small business`
+5. `entrepreneur burnout and stress management`
+6. `delegation systems time management for CEOs`
+7. `90 day sprint quarterly business review`
 
 These follow KDP's keyword rules. They contain no quality claims like "best", no "free" or "on sale", no other authors' names or brands, and no Amazon program names.
 
