@@ -8,6 +8,11 @@ Here is a pattern you'll notice once you start looking for it: the owners who ha
 
 That's the whole secret. This guide walks you through every piece of it.
 
+::: science
+Does planning actually pay off for small businesses? A meta-analysis pooling dozens of studies of small firms (Brinckmann, Grichnik & Kapsa, 2010) found that business planning is positively related to performance, and that the link was **stronger for established businesses** than for brand-new startups. The effect is modest, not magic, but it's real. In other words, planning pays off most for owners who already have a business to plan with. That's you.
+:::
+
+
 ## What This Guide Will Do for You
 
 By the time you finish, you will have:
@@ -84,7 +89,21 @@ Can't find a whole weekend? Do one part per week for four weeks. The order matte
 **Owner Snapshots** are short illustrations of how these ideas play out in real businesses. They are composites drawn from common situations, not profiles of specific people.
 :::
 
+::: science
+**What the Research Says** boxes summarize the published studies behind the advice. Full citations are in the Notes & Sources section at the back of the book.
+:::
+
 **Worksheets** are where the real work happens. Don't skip them. Reading about planning feels productive. Writing your answers down changes things. If you get stuck on one, flip to *See It in Action* near the back of the book for a completed example.
+
+## How to Read the Research in This Book
+
+Every major recommendation in this guide is grounded in published research from psychology, management, behavioral economics, and health science. A few honest notes on how to use it:
+
+- **Studies describe averages, not guarantees.** A technique that helped most people in a study may help you a lot, a little, or not at all. Try it, and keep what works.
+- **Some studies are small or early.** Where the evidence is limited or debated, this book says so.
+- **Business is messy.** Most research can't perfectly mirror your company, your market, or your life. Use the findings as a strong starting point, not a rulebook.
+
+This book is for education, not professional advice. For legal, tax, financial, medical, or mental health decisions, talk to a qualified professional.
 
 ## One Promise Before We Start
 

@@ -13,7 +13,7 @@ MONTHS = [
      "How could I make my best customers feel genuinely appreciated, and what did they teach me?"),
     ("The Midpoint Reset", "You're halfway through. Use Worksheet 13.1 at the end of this month. Recommit, adjust, or release, deliberately and without guilt.",
      "Is my Big Goal still the right goal? What needs to change for the second half?"),
-    ("Recharge", "This is the month to take real time off, if you haven't already. A rested owner makes better decisions in the busy final stretch of the year.",
+    ("Recharge", "This is the month to take real time off, if you haven't already, and to rebuild your Green Minutes habit from Chapter 10. Rest regularly: research shows the benefits of time off fade after you return.",
      "What did I notice about my business, or myself, while I stepped back?"),
     ("Invest in Your People", "Look at your Team Map. Who's ready for more responsibility? Who needs more support? Hold meaningful one-on-ones and update role scorecards.",
      "Who on my team is ready to grow, and how can I help them do it?"),
@@ -135,7 +135,7 @@ def print_md():
 ::: {.planner}
 ### Weekly CEO Hour Template
 
-*Copy this page, or use it as your guide each week. Sixty minutes, same time every week.*
+*Copy this page, or use it as your guide each week. Sixty minutes, same time every week. Start with two minutes of slow breathing.*
 
 **Week of:** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_
 
@@ -186,7 +186,7 @@ def ebook_md():
                "2. How much progress have I made on my Big Goal?\n3. What am I most proud of this quarter?\n"
                "4. What should I keep, kill, or change, based on what I learned?\n5. What are my three priorities for the next sprint?\n"
                "6. How will I celebrate this quarter?\n")
-    out.append("## Your Weekly CEO Hour\n\nEvery week, at the same time, work through the six steps from Chapter 12: "
+    out.append("## Your Weekly CEO Hour\n\nEvery week, at the same time, work through the seven steps from Chapter 12: arrive with two minutes of slow breathing, "
                "update your scorecard, check your sprint priorities, solve the biggest problem, block next week's calendar, "
                "find one thing to delete or delegate, and record your win of the week.\n")
     return "\n".join(out)

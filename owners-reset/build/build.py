@@ -33,6 +33,7 @@ def read_manuscript(target):
         if f.endswith(".md"):
             parts.append(open(os.path.join(MS, f), encoding="utf-8").read())
     parts.append(planner.ebook_md() if target == "ebook" else planner.print_md())
+    parts.append(open(os.path.join(HERE, "notes.md"), encoding="utf-8").read())
     parts.append(closing_md())
     return "\n\n".join(parts)
 
@@ -167,11 +168,11 @@ def front_matter_html():
     isbn = f"<p>ISBN: {html.escape(C.ISBN)}</p>" if C.ISBN else ""
     return f"""
 <section class="title-page">
-  <div class="tp-top"><p class="tp-kicker">A New Year Coaching Guide</p></div>
-  <h1 class="tp-title">The Owner's<br>Reset</h1>
+  <p class="tp-kicker">Reset your business in one weekend</p>
+  <h1 class="tp-title"><span>The Owner&rsquo;s</span><span class="big">Reset</span></h1>
   <div class="tp-rule"></div>
-  <p class="tp-sub">{html.escape(C.SUBTITLE)}</p>
-  <p class="tp-tagline">{html.escape(C.TAGLINE)}</p>
+  <p class="tp-sub">A New Year Coaching Guide<br>and Workbook for Business Owners</p>
+  <div class="tp-mark"><svg viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg"><circle cx="150" cy="62" r="46" fill="#222"/><rect x="0" y="62" width="300" height="18" fill="#fff"/><rect x="0" y="61" width="300" height="2.4" fill="#222"/><rect x="104" y="69" width="92" height="3" rx="1.5" fill="#222"/><rect x="122" y="76" width="56" height="3" rx="1.5" fill="#222"/></svg></div>
   <p class="tp-author">{a}</p>
 </section>
 <section class="copyright-page">
@@ -230,12 +231,12 @@ const {{ chromium }} = require('playwright');
     run_node(js)
 
 
-def node_screenshot(html_path, out_img, w, h):
+def node_screenshot(html_path, out_img, w, h, scale=1):
     js = f"""
 const {{ chromium }} = require('playwright');
 (async () => {{
   const b = await chromium.launch();
-  const p = await b.newPage({{ viewport: {{ width: {w}, height: {h} }}, deviceScaleFactor: 1 }});
+  const p = await b.newPage({{ viewport: {{ width: {w}, height: {h} }}, deviceScaleFactor: {scale} }});
   await p.goto('file://{html_path}', {{ waitUntil: 'networkidle' }});
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({{ path: {json.dumps(out_img)}, type: 'jpeg', quality: 92 }});
@@ -363,88 +364,100 @@ Copyright © {C.COPYRIGHT_YEAR} {C.AUTHOR}. All rights reserved. Purchasers may 
 
 
 # ---------------------------------------------------------------- covers
-def cover_front_inner(scale_px=None):
-    return f"""
-<div class="kicker">Reset your business in one weekend</div>
-<div class="title"><span>The</span><span>Owner's</span><span>Reset</span></div>
-<div class="sub">{html.escape(C.SUBTITLE)}</div>
-<div class="tagline">{html.escape(C.TAGLINE)}</div>
-<div class="author">{html.escape(C.AUTHOR)}</div>
-"""
+# Editorial design: cream paper, ink-navy type, a flat terracotta sun rising over a navy sea.
+INK, CREAM, SEA, SUN = "#1d2b3a", "#f2ebde", "#1d2b3a", "#c4583a"
+HORIZON = 0.715   # horizon height as a fraction of the trimmed front cover
+
+
+def sea_svg(full_w, full_h, horizon_y, sun_cx, sun_r, stripes_cx):
+    """Full-bleed art layer, all units in inches (scaled x100 in the viewBox)."""
+    k = 100
+    W, H, hy = full_w * k, full_h * k, horizon_y * k
+    parts = [f'<rect x="0" y="0" width="{W:.1f}" height="{H:.1f}" fill="{CREAM}"/>']
+    if sun_cx is not None:
+        parts.append(f'<circle cx="{sun_cx * k:.1f}" cy="{hy:.1f}" r="{sun_r * k:.1f}" fill="{SUN}"/>')
+    parts.append(f'<rect x="0" y="{hy:.1f}" width="{W:.1f}" height="{H - hy:.1f}" fill="{SEA}"/>')
+    if stripes_cx is not None:
+        r = sun_r * k
+        for i, (wf, gap) in enumerate(((1.30, .10), (1.00, .22), (.70, .34), (.42, .46), (.18, .58))):
+            w, y, h = r * wf, hy + r * gap, r * .055
+            parts.append(f'<rect x="{stripes_cx * k - w / 2:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{h / 2:.1f}" fill="{SUN}" opacity="{1 - i * .14:.2f}"/>')
+    return (f'<svg class="art" viewBox="0 0 {W:.1f} {H:.1f}" width="{full_w}in" height="{full_h}in" '
+            f'xmlns="http://www.w3.org/2000/svg">{"".join(parts)}</svg>')
+
+
+def front_face_html(x, y, w, h):
+    """Type layer for the front, positioned over the trimmed front area (inches)."""
+    u = w
+    hz = h * HORIZON
+    return f"""<div class="face" style="left:{x}in;top:{y}in;width:{w}in;height:{h}in;--u:{u / 100:.4f}in">
+  <div class="f-kicker">Reset your business in one weekend</div>
+  <div class="f-title"><span class="t1">The Owner&rsquo;s</span><span class="t2">Reset</span></div>
+  <div class="f-rule"></div>
+  <div class="f-sub">A New Year Coaching Guide<br>and Workbook for Business Owners</div>
+  <div class="f-author" style="top:{hz + (h - hz) * .62:.3f}in">{html.escape(C.AUTHOR)}</div>
+</div>"""
 
 
 def build_ebook_cover():
     css = open(os.path.join(HERE, "cover.css"), encoding="utf-8").read()
+    w, h = 6.25, 10.0   # 1600 x 2560 px at 256 px/in
+    hz = h * HORIZON
+    art = sea_svg(w, h, hz, w * .70, w * .25, w * .70)
     doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{font_face_css()}{css}
-html,body{{margin:0;width:1600px;height:2560px;}} .front{{width:1600px;height:2560px;--u:1600px;}}</style></head>
-<body><div class="front">{sun_svg()}<div class="front-inner">{cover_front_inner()}</div></div></body></html>"""
+html,body{{margin:0;width:{w}in;height:{h}in;overflow:hidden;}}</style></head>
+<body><div class="sheet" style="width:{w}in;height:{h}in">{art}{front_face_html(0, 0, w, h)}</div></body></html>"""
     hp = os.path.join(WORK, "ebook-cover.html")
     open(hp, "w").write(doc)
     out = os.path.join(DIST, f"{SLUG}-kindle-cover-1600x2560.jpg")
-    node_screenshot(hp, out, 1600, 2560)
+    # CSS inch = 96px; scale so 6.25in -> 1600px
+    node_screenshot(hp, out, 600, 960, scale=1600 / 600)
     print(f"eBook cover -> {out}")
     return out
 
 
-def sun_svg():
-    rays = "".join(
-        f'<line x1="500" y1="1000" x2="{500 + 1400 * __import__("math").cos(__import__("math").radians(a)):.1f}" '
-        f'y2="{1000 - 1400 * __import__("math").sin(__import__("math").radians(a)):.1f}" />'
-        for a in range(8, 180, 10))
-    return f"""<svg class="sun" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
-<defs><radialGradient id="g" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#ffcf70"/><stop offset=".55" stop-color="#f29d38"/><stop offset="1" stop-color="#e0642b"/></radialGradient>
-<radialGradient id="glow" cx="50%" cy="100%" r="75%"><stop offset="0" stop-color="#f6a84a" stop-opacity=".45"/><stop offset="1" stop-color="#f6a84a" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="1000" height="1000" fill="url(#glow)"/>
-<g stroke="#f6b45c" stroke-opacity=".16" stroke-width="3">{rays}</g>
-<circle cx="500" cy="1000" r="300" fill="#e2672f"/><circle cx="500" cy="1000" r="230" fill="#ee8737"/><circle cx="500" cy="1000" r="155" fill="#f6a845"/><circle cx="500" cy="1000" r="80" fill="#fbc66a"/>
-<circle cx="500" cy="1000" r="360" fill="none" stroke="#f6b45c" stroke-opacity=".35" stroke-width="3"/>
-<circle cx="500" cy="1000" r="430" fill="none" stroke="#f6b45c" stroke-opacity=".18" stroke-width="2"/>
-</svg>"""
+BACK_COPY = """
+  <p class="b-hook">Your business grew.<br>So did your hours.</p>
+  <p>You didn&rsquo;t start a business to become its most overworked employee. Yet for many owners, every year looks the same: busy, reactive, and over before the big plans ever begin.</p>
+  <p><em>The Owner&rsquo;s Reset</em> is a practical, research-backed coaching guide and workbook. It walks you step by step through a deliberate business year, starting with one focused planning weekend.</p>
+  <ul>
+    <li><strong>Look back honestly</strong> with a numbers-based year in review</li>
+    <li><strong>Choose one Big Goal</strong> and the weekly actions that drive it</li>
+    <li><strong>Pull the four growth levers</strong> and price with confidence</li>
+    <li><strong>Get out of the weeds</strong> with simple systems and delegation</li>
+    <li><strong>Stay calm under pressure</strong> with science-based tools for hard business moments</li>
+    <li><strong>Execute all year</strong> with 90-day sprints and the Weekly CEO Hour</li>
+  </ul>
+  <p>Includes {ws} worksheets, a fully worked example plan, and an undated 12-month planner, so you can start any time.</p>
+"""
 
 
-def build_paperback_cover(page_count):
+def build_paperback_cover(page_count, worksheets):
     pc = page_count + (page_count % 2)  # KDP counts an even number of pages
     spine = round(pc * C.SPINE_PER_PAGE_WHITE, 4)
-    bleed = 0.125
-    W = bleed * 2 + C.TRIM_W * 2 + spine
-    H = C.TRIM_H + bleed * 2
+    b = 0.125
+    W = b * 2 + C.TRIM_W * 2 + spine
+    H = C.TRIM_H + b * 2
+    hz = b + C.TRIM_H * HORIZON
+    front_x = b + C.TRIM_W + spine
+    sun_cx = front_x + C.TRIM_W * .70
+    art = sea_svg(W, H, hz, sun_cx, C.TRIM_W * .22, sun_cx)
     css = open(os.path.join(HERE, "cover.css"), encoding="utf-8").read()
-    spine_txt = ""
+    spine_html = ""
     if pc > 79:
-        spine_txt = (f'<div class="spine-text"><span class="s-title">The Owner\'s Reset</span>'
-                     f'<span class="s-author">{html.escape(C.AUTHOR)}</span></div>')
-    back = f"""
-<div class="back-inner">
-  <p class="b-hook">Your business grew. So did your hours.<br>This is the year that changes.</p>
-  <p>You didn't start a business to become its most overworked employee. Yet for many owners, every year looks the same: busy, reactive, and over before the big plans ever get started.</p>
-  <p><em>The Owner's Reset</em> is a practical coaching guide and workbook that walks you, step by step, through a deliberate business year, starting with one focused planning weekend.</p>
-  <ul>
-    <li><strong>Look back honestly</strong> with a numbers-based year-in-review</li>
-    <li><strong>Keep, kill, or change</strong> the products, customers, and habits holding you back</li>
-    <li><strong>Choose one Big Goal</strong> and three pillars that make it real</li>
-    <li><strong>Pull the four growth levers</strong> and price with confidence</li>
-    <li><strong>Get out of the weeds</strong> with simple delegation and systems</li>
-    <li><strong>Execute all year</strong> with a 30-Day Kickoff, 90-day sprints, and the Weekly CEO Hour</li>
-  </ul>
-  <p>Includes 28 hands-on worksheets, a fully worked example plan, and an undated 12-month planner with quarterly reviews, so you can start any time.</p>
-  <p class="b-close">Plan your best year. Grow your profit. Get your time back.</p>
-</div>
-<div class="barcode-zone"></div>"""
+        spine_html = (f'<div class="spine" style="left:{b + C.TRIM_W}in;width:{spine}in;top:0;height:{hz}in">'
+                      f'<div class="spine-text"><span class="s-title">The Owner&rsquo;s Reset</span>'
+                      f'<span class="s-author">{html.escape(C.AUTHOR)}</span></div></div>')
+    back = (f'<div class="back" style="left:{b + 0.7}in;top:{b + 0.7}in;width:{C.TRIM_W - 1.4}in">'
+            + BACK_COPY.format(ws=worksheets) + "</div>"
+            + f'<div class="b-tag" style="left:{b + 0.7}in;top:{hz + 0.55}in;width:{C.TRIM_W - 3.6}in">'
+              f'Plan your best year.<br>Grow your profit.<br>Get your time back.</div>'
+            + f'<div class="barcode-zone" style="left:{b + C.TRIM_W - 0.35 - 2.2}in;top:{b + C.TRIM_H - 0.35 - 1.4}in"></div>')
     doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{font_face_css()}{css}
 @page {{ size: {W}in {H}in; margin: 0; }}
-html,body{{margin:0;}}
-.wrap{{width:{W}in;height:{H}in;display:flex;}}
-.back{{width:{bleed + C.TRIM_W}in;height:{H}in;}}
-.spine{{width:{spine}in;height:{H}in;}}
-.front{{width:{bleed + C.TRIM_W}in;height:{H}in;--u:{C.TRIM_W}in;}}
-.front-inner{{padding: {bleed + 0.6}in {bleed + 0.6}in {bleed + 0.6}in 0.6in;}}
-.back-inner{{padding: {bleed + 0.75}in 0.75in 0 {bleed + 0.75}in;}}
-.barcode-zone{{right:0.35in;bottom:{bleed + 0.35}in;}}
-</style></head><body><div class="wrap">
-<div class="back">{back}</div>
-<div class="spine">{spine_txt}</div>
-<div class="front">{sun_svg()}<div class="front-inner">{cover_front_inner()}</div></div>
-</div></body></html>"""
+html,body{{margin:0;}}</style></head><body>
+<div class="sheet" style="width:{W}in;height:{H}in">{art}{back}{spine_html}{front_face_html(front_x, b, C.TRIM_W, C.TRIM_H)}</div>
+</body></html>"""
     hp = os.path.join(WORK, "paperback-cover.html")
     open(hp, "w").write(doc)
     out = os.path.join(DIST, f"{SLUG}-paperback-cover-8.5x11-{pc}pages.pdf")
@@ -456,10 +469,18 @@ html,body{{margin:0;}}
     return out, W, H, spine, pc
 
 
+def count_worksheets():
+    n = 0
+    for f in os.listdir(MS):
+        if f.endswith(".md"):
+            n += len(re.findall(r"^### Worksheet", open(os.path.join(MS, f), encoding="utf-8").read(), re.M))
+    return n
+
+
 if __name__ == "__main__":
     pdf, n, toc, pages = build_print()
     cover = build_ebook_cover()
     build_epub(cover)
     build_docx()
-    build_paperback_cover(n)
+    build_paperback_cover(n, count_worksheets())
     json.dump({"pages": n, "toc_pages": pages}, open(os.path.join(WORK, "stats.json"), "w"), indent=1)

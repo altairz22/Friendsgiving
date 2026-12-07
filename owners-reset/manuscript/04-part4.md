@@ -13,13 +13,18 @@ This chapter gives you one small action a day for 30 days. Most take under 30 mi
 You will miss a day. That's fine. Life happens. The rule is simple: never miss two days in a row. If you miss Day 6, do Day 6 and Day 7 tomorrow, then keep going. Consistency isn't about perfection. It's about getting back on track quickly.
 :::
 
+::: science
+Habits take longer to form than the popular "21 days" myth suggests. In a small study that tracked people building new daily habits (Lally, van Jaarsveld, Potts & Wardle, 2010), it took a median of **66 days** for a behavior to become automatic, with a wide range from 18 to 254 days. The good news: missing a single day didn't meaningfully derail the process. Think of these 30 days as the start, not the finish.
+:::
+
+
 ## Week 1: Clear the Decks
 
 - [ ] **Day 1. Share the plan.** Tell one person you trust about your Big Goal. Saying it out loud makes it real.
 - [ ] **Day 2. Book your time off.** Put every vacation week and long weekend for the year on your calendar.
 - [ ] **Day 3. Do the subscription sweep.** Cancel every recurring charge you identified in Chapter 3.
 - [ ] **Day 4. Block your Owner Time.** Add a recurring weekly Weekly CEO Hour to your calendar for the rest of the year.
-- [ ] **Day 5. Clean your workspace.** Clear your desk and your computer desktop. A clear space helps a clear head.
+- [ ] **Day 5. Build your Calm Plan.** Fill in Worksheet 10.1, set your daily worry appointment, and put the Calm Card where you'll see it.
 - [ ] **Day 6. Get to inbox zero, once.** Archive everything older than 30 days. If it's important, it'll come back.
 - [ ] **Day 7. Rest.** Take a full day off. Practice the habit from day one.
 
@@ -77,6 +82,11 @@ A year is too long to hold your focus. Think about it: if a goal is due in Decem
 
 The fix is to break the year into four **90-day sprints**. Ninety days is long enough to make real progress on something meaningful, and short enough to feel urgent from day one. Each quarter becomes a fresh start with clear priorities, a clear finish line, and a natural moment to review and adjust.
 
+::: science
+Shorter horizons are more motivating. In a classic study (Bandura & Schunk, 1981), children working toward small, near-term subgoals made faster progress and developed more self-confidence than children given only a distant goal. And motivation rises as a finish line approaches, the **goal-gradient effect**: in one field study, coffee-shop customers bought coffee more frequently the closer they got to earning a free drink (Kivetz, Urminsky & Zheng, 2006). Four 90-day finish lines give you four of those surges a year instead of one.
+:::
+
+
 ## How to Plan a Sprint
 
 At the start of each quarter, set aside two to three hours (your planning pages are in the Owner's Planner at the back of this book) and work through these steps:
@@ -107,9 +117,10 @@ Here's the agenda:
 
 | Time | Step | What you do |
 |:---|:---|:---|
+| 2 min | **Arrive** | Phone away. Two minutes of Six-a-Minute Breathing (Chapter 10) to shift out of firefighting mode. |
 | 10 min | **Scorecard** | Update your numbers. Mark each on or off track. |
 | 10 min | **Sprint check** | Are your three priorities on track for this month's milestones? |
-| 15 min | **Problem solving** | Pick the one or two biggest issues. Find the root cause and decide what to do. |
+| 13 min | **Problem solving** | Pick the one or two biggest issues. Find the root cause and decide what to do. |
 | 15 min | **Plan the week** | Block time for priorities, marketing, and Owner Time *before* anything else fills the calendar. |
 | 5 min | **Delete or delegate** | Find one task to remove from your plate. |
 | 5 min | **Win of the week** | Write down one win, however small. |
@@ -188,6 +199,11 @@ When you realize you've drifted, resist two common reactions: panicking and thro
 
 **1. Pause.** Don't make major decisions in the middle of a bad week. Give yourself 24 hours before changing goals, cutting staff, or launching something new in a panic.
 
+::: science
+Emotions spill over into decisions. A major review of emotion and decision-making research (Lerner, Li, Valdesolo & Kassam, 2015) concluded that feelings caused by one situation, like a stressful morning, routinely carry over into unrelated decisions, often without our awareness. A short pause lets the emotion fade before you make choices you'll live with for months.
+:::
+
+
 **2. Diagnose.** Pull out your plan and go through each part with a traffic light:
 
 - **Green:** On track. Keep going.
@@ -218,6 +234,11 @@ When you realize you've drifted, resist two common reactions: panicking and thro
 **Coach's Corner: The plan is a tool, not a test.**
 Your plan isn't a contract you've signed with the universe, and missing part of it doesn't mean you failed. It's a tool for making better decisions. When reality changes, update the tool. The only real failure is abandoning the planning habit altogether.
 :::
+
+::: science
+How you treat yourself after a setback affects what happens next. In experiments by Breines and Chen (2012), people who responded to a failure with self-compassion rather than self-criticism were *more* motivated to improve. And remember the fresh start effect from Chapter 1: the start of any new week or month is a natural moment to restart (Dai, Milkman & Riis, 2014). You don't need to wait until next January.
+:::
+
 
 ::: worksheet
 ### Worksheet 13.1: The Midyear Reset
@@ -253,6 +274,11 @@ When it arrives, don't let the year slide past in a blur of holiday orders and y
 - **Read your Letter From December.** How much of it came true? You may be surprised how much did, even if not exactly as you imagined.
 - **Count your wins.** Ten at least. You'll find it easier this year, because you wrote one down every week in your CEO Hour.
 - **Thank your people.** Your team, your customers, your referral partners, your family. Specific, sincere thanks costs nothing and is remembered for years.
+
+::: science
+We consistently underestimate how much our thanks means to others. In experiments by Kumar and Epley (2018), people who wrote gratitude letters underestimated how surprised and positive the recipients would feel, and overestimated how awkward the recipients would find it. Gratitude benefits the giver too: in studies by Emmons and McCullough (2003), people who regularly wrote down things they were grateful for reported greater well-being than those who wrote about hassles.
+:::
+
 - **Celebrate.** Genuinely. You did the work.
 
 Then, when you're rested, open this guide back to Part One and begin again. Each time you go through this cycle, it gets faster, your thinking gets sharper, and your business becomes a little more yours.

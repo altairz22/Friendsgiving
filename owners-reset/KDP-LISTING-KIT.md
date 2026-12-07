@@ -10,8 +10,8 @@ Everything you need to fill in the Amazon KDP forms, in the order KDP asks for i
 
 | KDP step | File |
 |---|---|
-| Paperback → Manuscript | `dist/the-owners-reset-paperback-interior-8.5x11.pdf` (111 pages) |
-| Paperback → Cover ("Upload a cover you already have") | `dist/the-owners-reset-paperback-cover-8.5x11-112pages.pdf` |
+| Paperback → Manuscript | `dist/the-owners-reset-paperback-interior-8.5x11.pdf` (133 pages; KDP counts 134) |
+| Paperback → Cover ("Upload a cover you already have") | `dist/the-owners-reset-paperback-cover-8.5x11-134pages.pdf` |
 | Kindle eBook → Manuscript | `dist/the-owners-reset-kindle.epub` (passes EPUBCheck: 0 errors, 0 warnings) |
 | Kindle eBook → Cover | `dist/the-owners-reset-kindle-cover-1600x2560.jpg` |
 | (Optional) editable master | `dist/the-owners-reset-editable-manuscript.docx` |
@@ -33,12 +33,13 @@ Everything you need to fill in the Amazon KDP forms, in the order KDP asks for i
 
 ## 3. Book description (copy into KDP's description box)
 
-About 2,100 characters including the formatting tags, under KDP's 4,000 limit. It uses only the basic tags KDP supports.
+About 2,600 characters including the formatting tags, under KDP's 4,000 limit. It uses only the basic tags KDP supports.
 
 ```html
 <h4><b>Your business grew. So did your hours. This is the year that changes.</b></h4>
 <p>You didn't start a business to become its most overworked employee. Yet for many owners, every year looks the same: busy, reactive, and over before the big plans ever get started.</p>
-<p><i>The Owner's Reset</i> is a practical coaching guide and workbook that walks you, step by step, through a deliberate business year, starting with one focused planning weekend. It's written for owners of established small businesses who are ready to stop running on fumes and start running the business on purpose.</p>
+<p><i>The Owner's Reset</i> is a practical, research-backed coaching guide and workbook that walks you, step by step, through a deliberate business year, starting with one focused planning weekend. It's written for owners of established small businesses who are ready to stop running on fumes and start running the business on purpose.</p>
+<p>Every major recommendation is grounded in published research from psychology, management, and behavioral economics, explained in plain English, with full sources at the back of the book.</p>
 <p><b>Inside, you'll learn how to:</b></p>
 <ul>
 <li><b>Look back honestly</b> with a numbers-based year-in-review, so you plan from facts, not feelings</li>
@@ -48,11 +49,13 @@ About 2,100 characters including the formatting tags, under KDP's 4,000 limit. I
 <li><b>Price with confidence</b> and pay yourself on purpose</li>
 <li><b>Build a simple marketing rhythm</b> you can keep, even in your busiest season</li>
 <li><b>Get out of the weeds</b> with the Delegation Ladder and the 30-minute process method</li>
+<li><b>Stay calm under pressure</b> with the Calm Owner's Toolkit: ten science-based tools for ten hard business moments, from payroll panic to the 2 a.m. worry spiral</li>
 <li><b>Execute all year</b> with a 30-Day Kickoff, 90-day sprints, and the one-hour weekly habit that ties it all together</li>
 </ul>
 <p><b>What makes this guide different:</b></p>
 <ul>
-<li><b>28 hands-on worksheets</b>, not just ideas</li>
+<li><b>29 hands-on worksheets</b>, not just ideas</li>
+<li><b>"What the Research Says" boxes</b> in every chapter, plus full notes and sources</li>
 <li><b>A fully worked example plan</b>, so you can see what good answers look like</li>
 <li><b>An undated 12-month planner</b> with monthly plan and review pages plus quarterly reviews. Start in January, or any month.</li>
 <li><b>A "Reset Weekend" schedule</b> and a one-hour quick-start for busy owners</li>
@@ -68,7 +71,7 @@ About 2,100 characters including the formatting tags, under KDP's 4,000 limit. I
 3. `annual business planning guide for owners`
 4. `year end business review and planning`
 5. `90 day business plan quarterly goals`
-6. `entrepreneur workbook profit and marketing`
+6. `stress management for small business owners`
 7. `2027 business planner undated workbook`
 
 These follow KDP's keyword rules. They contain no quality claims like "best", no "free" or "on sale", no other authors' names or brands, and no Amazon program names.
@@ -109,7 +112,7 @@ The interior meets KDP's specs:
 - All fonts embedded as TrueType
 - Smallest text is 7.5pt (KDP's minimum is 7pt)
 - No more than 4 blank pages in a row anywhere; no bleed objects
-- **Cover size:** 17.502" × 11.25", from 0.125" bleed + 8.5" back + 0.2522" spine + 8.5" front + 0.125" bleed. The spine is 112 pages × 0.002252" for white paper, and the spine text is allowed because the book is over 79 pages.
+- **Cover size:** 17.552" × 11.25", from 0.125" bleed + 8.5" back + 0.3018" spine + 8.5" front + 0.125" bleed. The spine is 134 pages × 0.002252" for white paper, and the spine text is allowed because the book is over 79 pages.
 - **Barcode:** a clear white box is reserved at the lower right of the back cover, and KDP prints the barcode there.
 
 If KDP's previewer reports a different page count, tell Claude the number and it will regenerate the cover with the matching spine width.
@@ -118,12 +121,12 @@ If KDP's previewer reports a different page count, tell Claude the number and it
 
 | | Suggested price | Royalty | Approx. earnings per sale |
 |---|---|---|---|
-| Paperback (8.5×11, 112 pp) | **$16.99** | 60% minus print cost (~$2.90) | **≈ $7.29** |
+| Paperback (8.5×11, 134 pp) | **$16.99** | 60% minus print cost (~$3.28) | **≈ $6.91** |
 | Kindle eBook | **$6.99** | 70% (price must be $2.99–$12.99) | **≈ $4.80** after delivery fee |
 
 **Why these prices:**
 - **Paperback:** books that teach a method in this niche sell for about $15.99–18. Low-content planners sell for $7–13, and you don't want to be priced like one.
-- **Print cost:** $1.00 + $0.017 per page for 8.5×11 black-ink books, so about $2.90 at 112 pages.
+- **Print cost:** $1.00 + $0.017 per page for 8.5×11 black-ink books, so about $3.28 at 134 pages.
 - **Kindle:** the 70% royalty needs the eBook at least 20% below the paperback price. $6.99 qualifies easily.
 
 **Launch tip:** consider $4.99 Kindle / $14.99 paperback for launch week, then raise prices once you have reviews.
@@ -131,6 +134,7 @@ If KDP's previewer reports a different page count, tell Claude the number and it
 ## 9. Final checklist before you hit Publish
 
 - [ ] Author name set in `build/config.py` and the book rebuilt (no "[AUTHOR NAME]" anywhere)
+- [ ] Spot-check a few of the research claims against the Notes & Sources (the citations were verified via web searches of abstracts and summaries; if you want extra certainty, look up any study that matters to you)
 - [ ] Read the whole book once. Put it in your own voice where you can, and add your own stories if you have them. That makes it stronger and more authentically yours.
 - [ ] Title and subtitle entered exactly as in section 2
 - [ ] Low-content box left **unchecked**

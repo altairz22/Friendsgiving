@@ -45,6 +45,11 @@ Use these prompts to get started:
 
 Don't edit yourself. If part of you thinks "that's unrealistic," write it down anyway. You can sort what's realistic later. Right now, you're giving yourself permission to want something.
 
+::: science
+This exercise is adapted from one of the most studied tools in positive psychology, the **"Best Possible Self"** exercise. In Laura King's original study (2001), people who wrote about their best possible future selves for 20 minutes a day over four days reported greater well-being than control groups, and a meta-analysis of 29 studies found it reliably boosts optimism and well-being (Carrillo et al., 2019). Pairing the dream with a clear look at the obstacles, as you'll do with the pre-mortem in Chapter 5, is what psychologist Gabriele Oettingen calls **mental contrasting**, and a meta-analysis of 21 studies found that combining it with if-then planning (a method known as WOOP) had a small-to-moderate positive effect on reaching goals (Wang, Wang & Gai, 2021).
+:::
+
+
 ::: worksheet
 ### Worksheet 4.1: The Letter From December
 
@@ -87,6 +92,11 @@ Build your Ideal Week in this order. The order is the point:
 
 Think of it like packing a jar with rocks, pebbles, and sand. If you pour the sand in first (email, small tasks, interruptions), the big rocks never fit. Put the big rocks in first, and the sand settles in around them.
 
+::: science
+Time may matter more to your happiness than you think. In studies of more than 6,000 people across four countries (Whillans et al., 2017), those who spent money to buy themselves time, for example by paying for tasks they disliked, reported greater life satisfaction. The effects were modest, but consistent. Designing your week around what matters most is the same idea applied to your calendar.
+:::
+
+
 ::: worksheet
 ### Worksheet 4.3: My Ideal Week
 
@@ -121,6 +131,11 @@ Here's how most owners set goals: they make a list of twelve things they want to
 By March, two of those are half-done, three have been quietly abandoned, and the rest are sitting on a list that makes them feel guilty every time they see it.
 
 The problem isn't the goals. The problem is the *number* of goals. Focus is a finite resource, and spreading it across twelve priorities means none of them gets enough.
+
+::: science
+Decades of research by Edwin Locke and Gary Latham (2002) show that **specific, challenging goals** lead to higher performance than vague "do your best" goals, as long as people are committed and get feedback. That's why the Clear Goal Test below asks for something specific, measurable, and a little scary, and why this guide limits you to one Big Goal and three pillars rather than a dozen competing ones.
+:::
+
 
 ## The 1–3–4 Framework
 
@@ -174,6 +189,11 @@ What you need are **lead measures**: the activities you control that *drive* the
 
 You can't make revenue happen this week. But you *can* have ten sales conversations this week. Focus on the leads, and the lags follow.
 
+::: science
+Tracking matters. A meta-analysis of 138 studies with nearly 20,000 participants (Harkin et al., 2016) found that monitoring your progress toward a goal significantly increased the chances of reaching it, and the effect was larger when progress was **physically recorded** or **reported to someone else**. Your weekly scorecard (Chapter 12) is built on exactly this finding.
+:::
+
+
 ::: story
 **Owner Snapshot: Twelve calls a week.**
 Teresa, a commercial cleaning company owner, set a goal to add \$200,000 in annual contracts. For two years, she'd set similar goals and missed them. This time, she worked backward. She knew roughly one in four proposals became a contract, and one in three conversations led to a proposal. To land the twenty new contracts she needed, she had to hold about 240 conversations a year: roughly five a week. She doubled it to give herself a cushion and made it her one weekly number: twelve outreach calls, every week, tracked on a sticky note on her monitor. Some weeks she hit it; some weeks she didn't. But for the first time, she always knew exactly where she stood.
@@ -186,6 +206,11 @@ Before you commit, try this: imagine it's next December and you *missed* your Bi
 Maybe you got too busy delivering to keep marketing. Maybe a key employee left. Maybe you avoided raising prices because you were scared. Maybe you let the weekly planning habit slip in April.
 
 Whatever comes up, write it down. Then, for each risk, decide on one defense you'll put in place now. This sounds pessimistic, but it's one of the most practical tools there is. It's much easier to prevent a problem you've already imagined.
+
+::: science
+The pre-mortem was popularized by psychologist Gary Klein (2007). It builds on research into "prospective hindsight": when people imagine that an outcome has *already happened*, they come up with more reasons for it, about 30% more according to Klein's summary of the work by Mitchell, Russo and Pennington (1989). Imagining failure in advance surfaces risks that ordinary planning misses.
+:::
+
 
 ::: worksheet
 ### Worksheet 5.1: My Big Goal
@@ -288,6 +313,11 @@ That's a **33% increase in gross profit** from a 10% price increase. And here's 
 
 Most owners haven't raised prices in too long because they're afraid customers will leave. Some might. But usually far fewer leave than you fear, and the ones who leave are often your C and D customers from Chapter 3.
 
+::: science
+In a well-known McKinsey analysis of about 2,400 companies (Marn & Rosiello, 1992), a 1% improvement in price, with volume held steady, increased operating profit by an average of about 11%, a bigger boost than an equal 1% improvement in volume or costs. Your numbers will differ, but the principle holds: price is the most powerful lever most owners rarely pull.
+:::
+
+
 ::: coach
 **Coach's Corner: Your prices are a decision, not a fact.**
 You set your prices once, possibly years ago, possibly by guessing what competitors charged. Since then, your costs have risen, your skills have improved, and your reputation has grown. If you haven't reviewed your prices in the past twelve months, you're almost certainly undercharging. Raising prices isn't greedy. It's how you keep your business healthy enough to keep serving people.
@@ -298,6 +328,11 @@ You set your prices once, possibly years ago, possibly by guessing what competit
 In Chapter 4, you calculated your Owner's Number. Now let's make it real. Many owners pay themselves "whatever's left," which usually means paying themselves last, inconsistently, and too little.
 
 A healthier approach: treat your pay as a planned expense, just like rent. Talk with your accountant about the right method for your business structure. Many owners find it helpful to use separate bank accounts so money for taxes, profit, and owner's pay is set aside as revenue comes in, instead of hoping it'll be there later. When the money is moved first, the business learns to run on what remains.
+
+::: science
+This works with human nature rather than against it. Behavioral economist Richard Thaler, who later won the Nobel Prize, showed that people naturally sort money into mental "accounts" and spend differently depending on which account money sits in (Thaler, 1999). Separate bank accounts make that tendency work in your favor.
+:::
+
 
 ## Two Safety Numbers
 
@@ -312,6 +347,11 @@ If your fixed costs (rent, salaries, software, insurance, and your own planned p
 > **Cash in bank ÷ Monthly expenses = Months of runway**
 
 Many advisors suggest working toward at least three months of operating expenses in reserve. If you're far from that, building a cash cushion may belong in one of your pillars this year.
+
+::: science
+Many small businesses run with very little cushion. A large JPMorgan Chase Institute study of small-business bank accounts (2016) found that the median business held enough cash to cover only about **27 days** of typical outflows. A cash buffer isn't just a number; it's breathing room for better decisions.
+:::
+
 
 ::: tryit
 **Try This:** Pick one product or service and calculate its real profit after direct costs *and* your time at a fair hourly rate. You may discover your busiest offer is your least profitable one.
@@ -403,15 +443,30 @@ For most small businesses, referrals are the highest-converting and lowest-cost 
 3. **Say thank you, every time.** A handwritten note, a small gift, or a public shout-out. What you appreciate gets repeated.
 4. **Recruit referral partners.** List three businesses that serve your customers right before or after you do. Reach out and offer to refer *them* first.
 
+::: science
+Referrals tend to bring better customers. In a study of about 10,000 customers at a German bank (Schmitt, Skiera & Van den Bulte, 2011), customers who came in through referrals were more loyal and about 16% more valuable over time than customers acquired in other ways.
+:::
+
+
 ## The Follow-Up Gap
 
 Here's an uncomfortable truth: many sales aren't lost to competitors. They're lost to *silence*. The prospect was interested, got busy, and nobody followed up.
 
 Create a simple follow-up rhythm for every proposal or inquiry. For example: a check-in after two days, a helpful resource after a week, and a friendly "Should I close your file?" message after two weeks. That last one is surprisingly effective; it often prompts a decision either way.
 
+::: science
+Speed matters, too. In an audit of more than 2,000 U.S. companies' responses to web inquiries (Oldroyd, McElheran & Elkington, 2011), firms that tried to contact a lead within an hour were nearly seven times as likely to qualify it as firms that waited even an hour longer. Yet the average response time was 42 hours, and nearly a quarter of firms never responded at all.
+:::
+
+
 ## Your Weekly Marketing Rhythm
 
 Now turn all of this into a weekly habit. It doesn't need to be big. Three focused hours a week, done consistently for a full year, will outperform an occasional burst of frantic activity every time.
+
+::: science
+Familiarity builds trust. Psychologist Robert Zajonc (1968) showed that people tend to develop a preference for things simply because they've been exposed to them repeatedly, the **mere exposure effect**. Steady, consistent marketing keeps you familiar to the people who will eventually need you.
+:::
+
 
 Here's a sample rhythm:
 

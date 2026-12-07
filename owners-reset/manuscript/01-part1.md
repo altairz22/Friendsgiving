@@ -24,7 +24,12 @@ But growth changes the job. Every new customer brings more questions, more sched
 
 Here's the trap: the Doer and Manager jobs are *loud*. They come with deadlines, ringing phones, and customers standing in front of you. The Owner job is *quiet*. Nobody calls to remind you to rethink your pricing, plan your next hire, or decide what the business should look like in three years. So the loud jobs win every day, and the quiet job, the one that actually changes your future, gets the leftovers.
 
-Most owners spend the large majority of their week as Doer and Manager. The business can only grow as far as the Owner's thinking takes it. If nobody is doing the Owner's job, the business drifts.
+Many owners spend most of their week as Doer and Manager. The business can only grow as far as the Owner's thinking takes it. If nobody is doing the Owner's job, the business drifts.
+
+::: science
+How leaders spend their time is linked to results. In a study that tracked the weekly schedules of more than 1,100 CEOs across six countries (Bandiera, Prat, Hansen & Sadun, 2020), CEOs whose time leaned toward high-level, cross-functional activities, the "Owner" work in this chapter, tended to run more productive firms, with the gap emerging over several years. The authors are careful to note this is an association, but the pattern is striking.
+:::
+
 
 ::: coach
 **Coach's Corner: Busy is not a strategy.**
@@ -35,7 +40,12 @@ Being busy feels like progress because it's exhausting. But exhaustion isn't evi
 
 A fresh calendar is one of the most underrated assets in business. For a few weeks, you have something that will be scarce by March: a clean slate and the mental space to think.
 
-But most New Year's resolutions fail by February. Not because people are weak, but because a resolution is a wish without a system. "Grow the business this year" is a wish. "Have 20 sales conversations a month, tracked every Friday during a one-hour planning block" is a system.
+::: science
+Researchers at Wharton call this the **fresh start effect**. Studying Google searches, gym visits, and online goal commitments, Dai, Milkman and Riis (2014) found that people are significantly more likely to take on aspirational goals right after "temporal landmarks" like the start of a new year, month, or week. And resolutions are not doomed: in a six-month study (Norcross, Mrykalo & Blagys, 2002), 46% of people who made New Year's resolutions were still succeeding at six months, compared with just 4% of people who wanted to change but didn't make a resolution.
+:::
+
+
+But resolutions have a reputation for fizzling out, and plenty of them do. Not because people are weak, but because a resolution is often a wish without a system. "Grow the business this year" is a wish. "Have 20 sales conversations a month, tracked every Friday during a one-hour planning block" is a system.
 
 This guide is about systems, not wishes. Here are the three questions we'll answer together:
 
@@ -105,6 +115,11 @@ Neither version helps you plan. What you need is the **honest version**: the fac
 
 Block two hours. Pour a coffee. Let's look back.
 
+::: science
+Reflection is a performance tool, not navel-gazing. In a field experiment with trainees at a large outsourcing company (Di Stefano, Gino, Pisano & Staats, working paper, 2016), people who spent the last 15 minutes of each training day writing about lessons learned scored roughly 20% higher on the final test than those who didn't. A meta-analysis of team debriefs and after-action reviews (Tannenbaum & Cerasoli, 2013) found that structured reflection improved performance by roughly 20 to 25 percent on average.
+:::
+
+
 ## Step 1: Gather the Facts
 
 Feelings are important, but they're not a business review. Start with the numbers. If you have an accountant or bookkeeper, ask for last year's profit and loss statement. If your books are a mess (no judgment, that's common), use your bank statements and your best estimates. Approximate numbers beat no numbers.
@@ -151,6 +166,11 @@ That last calculation can sting. If you worked 55 hours a week for 50 weeks (2,7
 Owners are notoriously bad at this step. We sprint from one problem to the next and rarely stop to notice what went *right*. That isn't humility; it's a blind spot. You need to know your wins because they show you what works, and what works is what you should do more of.
 
 Aim for ten. Big and small both count: the client you landed, the hire who turned out great, the hard conversation you finally had, the process you fixed, the month you didn't panic about payroll.
+
+::: science
+Why owners forget their wins: psychologists have found that bad events tend to have a stronger and longer-lasting impact on us than good events of the same size (Baumeister, Bratslavsky, Finkenauer & Vohs, 2001). Recording wins deliberately counteracts that bias. And progress matters: in an analysis of nearly 12,000 daily diary entries from knowledge workers, Teresa Amabile and Steven Kramer (2011), drawing on 238 people at seven companies, found that making progress in meaningful work, even small wins, was the single most powerful boost to people's motivation and emotions at work.
+:::
+
 
 ## Step 3: Harvest the Lessons
 
@@ -251,6 +271,11 @@ What to do with D customers: you have two options, and both are fine. **Reprice*
 
 Letting go of a paying customer feels terrifying. But D customers take up the time and energy that should go toward finding and serving more A customers. Releasing them usually makes room for better ones.
 
+::: science
+When companies measure the true profit of each customer, including the cost of serving them, the results are often startling. Robert Kaplan, the Harvard professor who co-developed activity-based costing, describes a typical "whale curve": a minority of customers generate well over 100% of total profits, while the least profitable customers *lose* money and drag the total back down (Kaplan & Narayanan, 2001). Revenue alone can hide this completely.
+:::
+
+
 ::: coach
 **Coach's Corner: Revenue is vanity, profit is sanity.**
 A customer who brings in a lot of revenue but takes huge amounts of your time can be your *least* profitable customer. When you grade customers, think about everything they cost you, including the evenings you spent stressed about them.
@@ -261,6 +286,11 @@ A customer who brings in a lot of revenue but takes huge amounts of your time ca
 This one is quick and almost always pays for itself. Pull the last three months of your business bank and credit card statements. Highlight every recurring charge. For each one, ask: *Did we actually use this last month? Would we sign up for it again today?*
 
 If the answer is no, cancel it today. Not "look into it." Cancel it.
+
+::: science
+Why it's so hard to kill things: we're wired to keep investing in something because of what we've *already* put into it, the **sunk cost effect**. In a classic field experiment, theatergoers who paid full price for season tickets attended more plays in the first half of the season than those randomly given a discount (Arkes & Blumer, 1985). Money already spent was driving the decision. The question for every Keep, Kill, Change decision isn't "How much have I put into this?" It's "Knowing what I know now, would I start this today?"
+:::
+
 
 ## The Commitment Audit
 
