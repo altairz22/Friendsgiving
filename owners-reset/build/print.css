@@ -1,0 +1,108 @@
+/* Print interior: KDP 8.5 x 11 in, B&W, no bleed.
+   Inside (gutter) margin 0.95in > KDP minimum (0.5in for 151-300 pages); outside 0.7in > 0.25in minimum. */
+@page {
+  size: 8.5in 11in;
+  margin: 0.8in 0.7in 0.85in 0.95in;
+  @bottom-center { content: counter(page); font-family: 'BookSans', sans-serif; font-size: 9pt; color: #555; padding-top: 0.25in; }
+}
+@page :left  { margin-left: 0.7in;  margin-right: 0.95in; }
+@page :right { margin-left: 0.95in; margin-right: 0.7in; }
+@page front  { @bottom-center { content: none; } }
+@page partpg { @bottom-center { content: none; } }
+
+:root { --ink: #111; --mute: #555; --rule: #8a8a8a; --soft: #ececec; --softer: #f5f5f5; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: 'BookSerif', Georgia, serif; font-size: 11.5pt; line-height: 1.55; color: var(--ink); hyphens: auto; -webkit-hyphens: auto; margin: 0;
+  orphans: 3; widows: 3;
+}
+p { margin: 0 0 0.7em; text-align: left; }
+strong { font-weight: 650; }
+em { font-style: italic; }
+
+/* ---------- front matter ---------- */
+.title-page, .copyright-page, .toc-page { page: front; }
+.title-page { height: 9.2in; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; break-after: page; }
+.tp-kicker { font-family: 'BookSans'; letter-spacing: .28em; text-transform: uppercase; font-size: 9.5pt; color: var(--mute); margin-bottom: .5in; }
+.tp-title { font-family: 'BookDisplay'; font-weight: 700; font-size: 60pt; line-height: .98; margin: 0; letter-spacing: -.01em; }
+.tp-rule { width: 1.2in; height: 3px; background: var(--ink); margin: .35in auto; }
+.tp-sub { font-size: 15pt; max-width: 5in; line-height: 1.35; margin: 0 auto .2in; }
+.tp-tagline { font-style: italic; color: var(--mute); font-size: 11.5pt; }
+.tp-author { margin-top: 1.4in; font-family: 'BookSans'; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: 11pt; }
+.copyright-page { height: 9.2in; display: flex; flex-direction: column; justify-content: flex-end; break-after: page; font-size: 9pt; line-height: 1.5; color: #222; }
+.copyright-page p { margin-bottom: .9em; }
+.toc-page { break-after: page; }
+.toc-part { margin: 16pt 0 5pt; font-family: 'BookSans'; font-size: 8.5pt; letter-spacing: .2em; text-transform: uppercase; color: var(--mute); break-after: avoid; }
+.toc-part .toc-part-title { color: var(--ink); font-weight: 600; letter-spacing: .12em; }
+.toc-row { display: flex; align-items: baseline; gap: 8pt; font-size: 11pt; padding: 2.5pt 0; }
+.toc-num { width: 18pt; font-family: 'BookDisplay'; font-weight: 600; color: var(--mute); text-align: right; flex: none; }
+.toc-title { flex: none; max-width: 5.2in; }
+.toc-dots { flex: 1; border-bottom: 1px dotted #999; transform: translateY(-3pt); }
+.toc-pg { font-family: 'BookSans'; font-size: 10pt; flex: none; min-width: 22pt; text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ---------- part pages ---------- */
+.part-page { page: partpg; break-before: page; break-after: page; height: 9.2in; display: flex; align-items: center; justify-content: center; text-align: center; }
+.part-inner { border-top: 2.5px solid var(--ink); border-bottom: 2.5px solid var(--ink); padding: .6in .3in; width: 5.6in; }
+.part-num { font-family: 'BookSans'; text-transform: uppercase; letter-spacing: .32em; font-size: 11pt; color: var(--mute); margin-bottom: .25in; }
+.part-title { font-family: 'BookDisplay'; font-weight: 650; font-size: 40pt; line-height: 1.05; margin: 0; }
+.part-rule { width: .6in; height: 2px; background: var(--ink); margin: .3in auto; }
+.part-tag { font-style: italic; font-size: 14pt; line-height: 1.4; color: #333; margin: 0 auto; max-width: 4.4in; }
+
+/* ---------- chapters ---------- */
+.ch-label { break-before: page; font-family: 'BookSans'; text-transform: uppercase; letter-spacing: .3em; font-size: 9pt; color: var(--mute); margin: .35in 0 6pt; break-after: avoid; }
+.toc-page .ch-label { break-before: auto; }
+h1.chapter { font-family: 'BookDisplay'; font-weight: 650; font-size: 32pt; line-height: 1.08; margin: 0 0 .45in; padding-bottom: .22in; border-bottom: 2.5px solid var(--ink); letter-spacing: -.005em; }
+h1.chapter + p::first-letter { font-family: 'BookDisplay'; font-weight: 600; float: left; font-size: 3.55em; line-height: .82; margin: .06em .08em 0 0; }
+h2 { font-family: 'BookDisplay'; font-weight: 600; font-size: 17pt; line-height: 1.2; margin: 1.3em 0 .45em; break-after: avoid; }
+h3 { font-family: 'BookSans'; font-weight: 700; font-size: 11pt; margin: 1em 0 .4em; break-after: avoid; }
+ul, ol { margin: 0 0 .8em; padding-left: 1.3em; }
+li { margin-bottom: .3em; }
+blockquote { margin: .9em 0; padding: .55em 1em; border-left: 3px solid var(--ink); background: var(--softer); font-size: 11pt; break-inside: avoid; }
+blockquote p:last-child { margin: 0; }
+
+/* ---------- tables ---------- */
+table { width: 100%; border-collapse: collapse; margin: .7em 0 1em; font-size: 9.8pt; line-height: 1.35; break-inside: avoid; }
+th, td { border: 1px solid #777; padding: 5pt 6pt; vertical-align: top; }
+thead th { background: var(--soft); font-family: 'BookSans'; font-size: 8.6pt; font-weight: 700; text-align: left; }
+td:empty { height: 0.36in; }
+tr td:empty:only-child { height: .36in; }
+.worksheet table td, .planner table td { height: .34in; }
+
+/* ---------- callouts ---------- */
+.coach, .tryit, .story { margin: 1.1em 0; padding: .7em 1em .55em; break-inside: avoid; font-size: 10.8pt; }
+.coach { border: 1.5px solid var(--ink); border-left: 6px solid var(--ink); }
+.tryit { background: var(--soft); border-radius: 4px; }
+.story { border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); font-style: normal; }
+.story strong:first-child, .coach strong:first-child, .tryit strong:first-child { font-family: 'BookSans'; font-size: 10pt; }
+.coach p:last-child, .tryit p:last-child, .story p:last-child { margin-bottom: .2em; }
+
+/* ---------- worksheets ---------- */
+.worksheet, .planner { border: 1.6px solid var(--ink); padding: 0 .22in .16in; margin: 1.1em 0; break-inside: avoid; position: relative; }
+.worksheet > h3, .planner > h3 { margin: 0 -.22in .16in; padding: .12in .22in; background: var(--soft); border-bottom: 1.6px solid var(--ink); font-family: 'BookDisplay'; font-weight: 650; font-size: 14pt; }
+.worksheet > h3::before { content: "WORKSHEET"; display: block; font-family: 'BookSans'; font-size: 7.5pt; font-weight: 700; letter-spacing: .25em; color: var(--mute); margin-bottom: 2pt; }
+.planner > h3::before { content: "THE OWNER'S PLANNER"; display: block; font-family: 'BookSans'; font-size: 7.5pt; font-weight: 700; letter-spacing: .25em; color: var(--mute); margin-bottom: 2pt; }
+.worksheet p, .planner p { margin-bottom: .45em; }
+.lines { margin: .1em 0 .8em; }
+.ln { height: .34in; border-bottom: 1px solid var(--rule); }
+ol.numlines { margin: 0 0 .8em; padding-left: 1.4em; }
+ol.numlines li { height: .34in; border-bottom: 1px solid var(--rule); margin: 0; }
+ol.numlines li::marker { font-family: 'BookSans'; font-size: 9pt; color: var(--mute); }
+ul.task-list { list-style: none; padding-left: 0; }
+ul.task-list li { padding-left: 1.6em; text-indent: -1.6em; margin-bottom: .45em; }
+ul.task-list input[type=checkbox] { appearance: none; -webkit-appearance: none; width: 11pt; height: 11pt; border: 1.3px solid var(--ink); border-radius: 2px; margin: 0 .55em 0 0; vertical-align: -1.5pt; }
+ul.task-list label { display: inline; }
+
+/* planner pages: one block per page */
+.planner.month, .planner.quarter { break-before: page; }
+.planner .theme { background: var(--softer); border-left: 3px solid var(--ink); padding: .45em .8em; margin: .2em 0 .8em; font-size: 10.5pt; }
+.planner .theme p { margin: 0; }
+.planner table { margin: .4em 0 .8em; }
+
+.pagebreak { break-after: page; }
+
+/* planner: each block is designed to fit one page; let the browser lay it out without avoid-break heuristics */
+.planner, .planner table { break-inside: auto; }
+.planner tr { break-inside: avoid; }
+.planner .ln, .planner ol.numlines li { height: .32in; }
+.planner table td { height: .3in; padding-top: 3pt; padding-bottom: 3pt; }
+.part-title, h1.chapter, .tp-title { text-wrap: balance; }
