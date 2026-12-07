@@ -25,11 +25,11 @@ To find it, add up:
 
 That total is the minimum the business needs to pay *you* each year. Not "whatever is left over." A planned, deliberate number. We'll build the business plan around it in Chapter 6.
 
-## The Letter From December
+## The Letter From the Future
 
 This next exercise is the heart of this chapter, and it's one of the most powerful planning tools in this guide.
 
-Imagine it's December 31, one year from now. The year you're about to begin went *brilliantly*. Not perfectly, but genuinely, satisfyingly well.
+Imagine it's exactly one year from today. The year you're about to begin went *brilliantly*. Not perfectly, but genuinely, satisfyingly well.
 
 Write a letter from that future version of yourself to the you who's reading this right now. Write in the past tense, as if it already happened. Be specific. Don't write "business grew." Write "We hit \$420,000 in revenue, I paid myself \$110,000, and I took the whole last week of August off at the lake with my phone in a drawer."
 
@@ -51,11 +51,11 @@ This exercise is adapted from one of the most studied tools in positive psycholo
 
 
 ::: worksheet
-### Worksheet 4.1: The Letter From December
+### Worksheet 4.1: The Letter From the Future
 
 Dear me,
 
-It's December 31, and I want to tell you about the year we just had...
+It's one year from today, and I want to tell you about the year we just had...
 
 {{lines 22}}
 :::
@@ -71,7 +71,7 @@ It's December 31, and I want to tell you about the year we just had...
 | Estimated personal taxes | |
 | **My Owner's Number** | |
 
-**What I actually paid myself last year** (from Worksheet 2.1): \$\_\_\_\_\_\_\_\_\_\_
+**What I actually paid myself in the past 12 months** (from Worksheet 2.1): \$\_\_\_\_\_\_\_\_\_\_
 
 **The gap I need to close:** \$\_\_\_\_\_\_\_\_\_\_
 :::
@@ -121,14 +121,14 @@ Sketch your ideal weekly rhythm. Use labels like **Owner**, **Deep Work**, **Cli
 
 ::: coach
 **Coach's Corner: Book your vacations before you book your clients.**
-If time off isn't on the calendar in January, it won't happen in July. Something "urgent" will always come up. Choose your weeks off right now, tell your team and family, and plan the business around them. You'll be amazed how much gets done in the weeks before a vacation, and how much clearer you think when you come back.
+If time off isn't on the calendar in your first week, it won't happen six months from now. Something "urgent" will always come up. Choose your weeks off right now, tell your team and family, and plan the business around them. You'll be amazed how much gets done in the weeks before a vacation, and how much clearer you think when you come back.
 :::
 
 #! 5 | Fewer, Bigger Goals
 
 Here's how most owners set goals: they make a list of twelve things they want to do this year. Launch a new service. Fix the website. Hire an assistant. Post on social media every day. Get the books in order. Raise prices. Lose fifteen pounds. Read more.
 
-By March, two of those are half-done, three have been quietly abandoned, and the rest are sitting on a list that makes them feel guilty every time they see it.
+Three months later, two of those are half-done, three have been quietly abandoned, and the rest are sitting on a list that makes them feel guilty every time they see it.
 
 The problem isn't the goals. The problem is the *number* of goals. Focus is a finite resource, and spreading it across twelve priorities means none of them gets enough.
 
@@ -149,24 +149,24 @@ That's it. One destination, three roads, four legs of the journey.
 
 ## Choosing Your Big Goal
 
-Your Big Goal should come straight out of your Letter From December and your Owner's Number. Look back at what you wrote. What's the *one* outcome that, if you achieved it, would make most of the rest happen or matter less?
+Your Big Goal should come straight out of your Letter From the Future and your Owner's Number. Look back at what you wrote. What's the *one* outcome that, if you achieved it, would make most of the rest happen or matter less?
 
 Big Goals usually fall into one of these types:
 
 - **Profit goal:** "Reach \$150,000 in net profit."
 - **Owner pay goal:** "Pay myself \$120,000 while working no more than 45 hours a week."
 - **Revenue goal:** "Grow revenue to \$750,000 at a 20% net margin."
-- **Freedom goal:** "Run the business for four consecutive weeks without me, by December."
+- **Freedom goal:** "Run the business for four consecutive weeks without me, within 12 months."
 - **Build goal:** "Open the second location by October 1."
 
-Notice that a revenue goal on its own is the weakest option. You can grow revenue and make less money; many owners did exactly that last year. If you choose a revenue goal, attach a profit or margin target to it.
+Notice that a revenue goal on its own is the weakest option. You can grow revenue and make less money; many owners have done exactly that. If you choose a revenue goal, attach a profit or margin target to it.
 
 ## The Clear Goal Test
 
 Run your Big Goal through these five questions. If it fails any of them, rewrite it until it passes.
 
-1. **Could a stranger tell on December 31 whether you hit it?** "Grow the business" fails. "\$500,000 in revenue at a 15% net margin" passes.
-2. **Does it excite you, and scare you a little?** If it's easy, it won't change anything. If it's impossible, you'll quit by spring.
+1. **Could a stranger tell on your finish date whether you hit it?** "Grow the business" fails. "\$500,000 in revenue at a 15% net margin" passes.
+2. **Does it excite you, and scare you a little?** If it's easy, it won't change anything. If it's impossible, you'll quit within a few months.
 3. **Do you control the inputs?** You can't control the economy, but you can control how many sales conversations you have, what you charge, and what you spend.
 4. **Would achieving it really change things?** For your income, your time, or your business's value, not just your ego.
 5. **Do you know the first step?** If you can't name what you'd do on Monday morning, it's not a goal yet. It's a dream.
@@ -201,7 +201,7 @@ Teresa, a commercial cleaning company owner, set a goal to add \$200,000 in annu
 
 ## Run a Pre-Mortem
 
-Before you commit, try this: imagine it's next December and you *missed* your Big Goal. Badly. Now ask: **why?**
+Before you commit, try this: imagine it's one year from now and you *missed* your Big Goal. Badly. Now ask: **why?**
 
 Maybe you got too busy delivering to keep marketing. Maybe a key employee left. Maybe you avoided raising prices because you were scared. Maybe you let the weekly planning habit slip in April.
 
@@ -221,7 +221,7 @@ The pre-mortem was popularized by psychologist Gary Klein (2007). It builds on r
 
 **Clear Goal Test** (check each one it passes):
 
-- [ ] A stranger could tell on December 31 whether I hit it
+- [ ] A stranger could tell on my finish date whether I hit it
 - [ ] It excites me and scares me a little
 - [ ] I control the key inputs
 - [ ] Achieving it would genuinely change things
@@ -241,7 +241,7 @@ The pre-mortem was popularized by psychologist Gary Klein (2007). It builds on r
 
 Your pillars are the three supporting goals that make the Big Goal possible. Common pillars include Sales & Marketing, Profit & Pricing, Team & Systems, Customer Experience, and Owner Freedom.
 
-| | Pillar | What "done" looks like by December | Weekly lead measure |
+| | Pillar | What "done" looks like in 12 months | Weekly lead measure |
 |:---:|:---|:---|:---|
 | 1 | | | |
 | 2 | | | |
@@ -251,7 +251,7 @@ Your pillars are the three supporting goals that make the Big Goal possible. Com
 ::: worksheet
 ### Worksheet 5.3: The Pre-Mortem
 
-It's next December, and I missed my Big Goal. The most likely reasons are:
+It's one year from now, and I missed my Big Goal. The most likely reasons are:
 
 | Why I might fail | My defense, starting now |
 |:---|:---|

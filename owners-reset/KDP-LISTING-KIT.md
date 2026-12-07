@@ -20,8 +20,8 @@ Everything you need to fill in the Amazon KDP forms, in the order KDP asks for i
 
 - **Language:** English
 - **Book title:** The Owner's Reset
-- **Subtitle:** A New Year Coaching Guide and Workbook for Business Owners
-  - Title and subtitle together are about 75 characters, well under KDP's 200 limit, and they match the cover text.
+- **Subtitle:** A Research-Backed Coaching Guide and Workbook for Business Owners
+  - Title and subtitle together are about 82 characters, well under KDP's 200 limit, and they match the cover text.
 - **Series:** leave blank
 - **Edition number:** leave blank (or 1)
 - **Author:** your name or pen name (must match the cover)
@@ -57,7 +57,7 @@ About 2,600 characters including the formatting tags, under KDP's 4,000 limit. I
 <li><b>29 hands-on worksheets</b>, not just ideas</li>
 <li><b>"What the Research Says" boxes</b> in every chapter, plus full notes and sources</li>
 <li><b>A fully worked example plan</b>, so you can see what good answers look like</li>
-<li><b>An undated 12-month planner</b> with monthly plan and review pages plus quarterly reviews. Start in January, or any month.</li>
+<li><b>An undated 12-month planner</b> with monthly plan and review pages plus quarterly reviews. Start any month of the year.</li>
 <li><b>A "Reset Weekend" schedule</b> and a one-hour quick-start for busy owners</li>
 </ul>
 <p>Whether you run a bakery, a contracting company, an agency, a salon, or a consulting practice, this is your plan for a year you design, not one that just happens to you.</p>
@@ -72,7 +72,7 @@ About 2,600 characters including the formatting tags, under KDP's 4,000 limit. I
 4. `year end business review and planning`
 5. `90 day business plan quarterly goals`
 6. `stress management for small business owners`
-7. `2027 business planner undated workbook`
+7. `undated business planner start any time`
 
 These follow KDP's keyword rules. They contain no quality claims like "best", no "free" or "on sale", no other authors' names or brands, and no Amazon program names.
 
@@ -145,8 +145,8 @@ If KDP's previewer reports a different page count, tell Claude the number and it
 
 ## 10. Ideas to make it sell (after publishing)
 
-- **Timing:** publish by mid-December so the book is live and indexed for the January planning season, when searches for planners and goal-setting peak.
+- **Timing:** the book is evergreen, so publish whenever it's ready. Demand for planning books still tends to rise around fresh-start moments (January, the start of a quarter, back-to-school season), so those are good times to push ads and promotions.
 - **Use A+ Content** (free in KDP Marketing) to show interior spreads: a worksheet, the Reset Weekend schedule, and a planner page. Buyers of workbooks want to see inside.
 - **Get early reviews ethically.** Give copies to business-owner friends and ask for honest reviews. Never pay for reviews or swap reviews; Amazon prohibits it.
-- **Run a small Amazon Ads campaign** in January on the keywords above.
-- **Reuse it every year:** because the book is undated, you only change keyword 7 to the new year each December.
+- **Run a small Amazon Ads campaign** on the keywords above, and increase the budget around fresh-start moments like the new year or a new quarter.
+- **Sell it every month:** because the book is undated and never mentions a specific year, it never goes out of date. You never need a new edition.

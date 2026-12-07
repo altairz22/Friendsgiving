@@ -1,6 +1,6 @@
 # Edit these values, then run:  python3 build/build.py
 TITLE = "The Owner's Reset"
-SUBTITLE = "A New Year Coaching Guide and Workbook for Business Owners"
+SUBTITLE = "A Research-Backed Coaching Guide and Workbook for Business Owners"
 TAGLINE = "Plan your best year. Grow your profit. Get your time back."
 AUTHOR = "[AUTHOR NAME]"          # <- your real name or pen name (must match KDP exactly)
 COPYRIGHT_YEAR = "2026"

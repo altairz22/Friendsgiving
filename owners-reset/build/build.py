@@ -171,7 +171,7 @@ def front_matter_html():
   <p class="tp-kicker">Reset your business in one weekend</p>
   <h1 class="tp-title"><span>The Owner&rsquo;s</span><span class="big">Reset</span></h1>
   <div class="tp-rule"></div>
-  <p class="tp-sub">A New Year Coaching Guide<br>and Workbook for Business Owners</p>
+  <p class="tp-sub">A Research-Backed Coaching Guide<br>and Workbook for Business Owners</p>
   <div class="tp-mark"><svg viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg"><circle cx="150" cy="62" r="46" fill="#222"/><rect x="0" y="62" width="300" height="18" fill="#fff"/><rect x="0" y="61" width="300" height="2.4" fill="#222"/><rect x="104" y="69" width="92" height="3" rx="1.5" fill="#222"/><rect x="122" y="76" width="56" height="3" rx="1.5" fill="#222"/></svg></div>
   <p class="tp-author">{a}</p>
 </section>
@@ -394,7 +394,7 @@ def front_face_html(x, y, w, h):
   <div class="f-kicker">Reset your business in one weekend</div>
   <div class="f-title"><span class="t1">The Owner&rsquo;s</span><span class="t2">Reset</span></div>
   <div class="f-rule"></div>
-  <div class="f-sub">A New Year Coaching Guide<br>and Workbook for Business Owners</div>
+  <div class="f-sub">A Research-Backed Coaching Guide<br>and Workbook for Business Owners</div>
   <div class="f-author" style="top:{hz + (h - hz) * .62:.3f}in">{html.escape(C.AUTHOR)}</div>
 </div>"""
 

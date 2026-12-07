@@ -4,9 +4,9 @@
 
 You've done the thinking. You have a Big Goal, three pillars, a clearer view of your numbers, and a list of things to keep, kill, and change. Now comes the part where most plans die: the first month.
 
-The first 30 days matter more than any other part of the year. Habits you build now will carry you through the busy months ahead. Habits you postpone until "things calm down" usually never start, because things never calm down.
+The first 30 days matter more than any other part of your plan year. Habits you build now will carry you through the busy months ahead. Habits you postpone until "things calm down" usually never start, because things never calm down.
 
-This chapter gives you one small action a day for 30 days. Most take under 30 minutes. Some take five. Start whenever you're ready: January 1, the first Monday of the year, or today. Check each one off as you go.
+This chapter gives you one small action a day for 30 days. Most take under 30 minutes. Some take five. Start whenever you're ready: the first of the month, next Monday, or today. Check each one off as you go.
 
 ::: coach
 **Coach's Corner: Don't break the chain twice.**
@@ -57,7 +57,7 @@ Habits take longer to form than the popular "21 days" myth suggests. In a small 
 - [ ] **Day 26. Schedule your marketing rhythm.** Put your weekly marketing blocks on the calendar for the rest of the quarter.
 - [ ] **Day 27. Hold your first one-on-ones.** Fifteen minutes with each direct report, using the format from Chapter 9.
 - [ ] **Day 28. Review your Weekly Five.** Look at four weeks of data. What do you notice?
-- [ ] **Day 29. Reread your Letter From December.** Does your first month look like the start of that year? Adjust if needed.
+- [ ] **Day 29. Reread your Letter From the Future.** Does your first month look like the start of that year? Adjust if needed.
 - [ ] **Day 30. Celebrate.** You did something most owners never do. Mark it with something you genuinely enjoy.
 
 ::: worksheet
@@ -78,7 +78,7 @@ Habits take longer to form than the popular "21 days" myth suggests. In a small 
 
 #! 12 | The 90-Day Sprint and the Weekly CEO Hour
 
-A year is too long to hold your focus. Think about it: if a goal is due in December, what's the natural level of urgency in February? Close to zero. There's always "plenty of time," until suddenly there isn't, and you're cramming in November.
+A year is too long to hold your focus. Think about it: if a goal is due twelve months from now, what's the natural level of urgency in month two? Close to zero. There's always "plenty of time," until suddenly there isn't, and you're cramming in month eleven.
 
 The fix is to break the year into four **90-day sprints**. Ninety days is long enough to make real progress on something meaningful, and short enough to feel urgent from day one. Each quarter becomes a fresh start with clear priorities, a clear finish line, and a natural moment to review and adjust.
 
@@ -189,7 +189,7 @@ Owners love new strategies, new tools, new ideas. But the thing that separates o
 
 Let's be clear about something: at some point this year, you will fall off track.
 
-A big client will leave. A key employee will quit. A family emergency will take you away for two weeks. A slow season will hit harder than expected. Or nothing dramatic will happen at all. You'll just get busy, skip a CEO Hour, then another, and look up in July realizing you haven't looked at your plan since March.
+A big client will leave. A key employee will quit. A family emergency will take you away for two weeks. A slow season will hit harder than expected. Or nothing dramatic will happen at all. You'll just get busy, skip a CEO Hour, then another, and look up months later realizing you haven't looked at your plan since your first sprint.
 
 This isn't failure. It's business. Every owner who has ever had a great year also had weeks and months when things fell apart. What separates them isn't that they never drift. It's that they **notice sooner and recover faster**.
 
@@ -227,7 +227,7 @@ Emotions spill over into decisions. A major review of emotion and decision-makin
 | **A big customer leaves.** | Look at your pipeline and your A-customer list. Turn up your primary marketing channel for 30 days. Ask what you could learn from why they left. |
 | **A key person quits.** | Document what they do *before* they leave. Use it as a chance to rethink the role, not just replace it. |
 | **A shiny new opportunity appears.** | Ask: "Does this serve my Big Goal?" If not, write it on a "Later" list and revisit at your next quarterly review. |
-| **I've lost motivation.** | Reread your Letter From December. Look at your wins list. Take a real day off. Motivation often follows rest, not the other way around. |
+| **I've lost motivation.** | Reread your Letter From the Future. Look at your wins list. Take a real day off. Motivation often follows rest, not the other way around. |
 | **It's all going wrong at once.** | Pick the single most important thing for the next seven days. Just one. Do that. Then pick the next. |
 
 ::: coach
@@ -236,7 +236,7 @@ Your plan isn't a contract you've signed with the universe, and missing part of 
 :::
 
 ::: science
-How you treat yourself after a setback affects what happens next. In experiments by Breines and Chen (2012), people who responded to a failure with self-compassion rather than self-criticism were *more* motivated to improve. And remember the fresh start effect from Chapter 1: the start of any new week or month is a natural moment to restart (Dai, Milkman & Riis, 2014). You don't need to wait until next January.
+How you treat yourself after a setback affects what happens next. In experiments by Breines and Chen (2012), people who responded to a failure with self-compassion rather than self-criticism were *more* motivated to improve. And remember the fresh start effect from Chapter 1: the start of any new week or month is a natural moment to restart (Dai, Milkman & Riis, 2014). You don't need to wait for a special date. Next Monday will do.
 :::
 
 
@@ -266,12 +266,12 @@ Use this whenever you've drifted, or as a planned check-in around the middle of 
 
 #! 14 | Finish Strong, Then Begin Again
 
-One day, sooner than you expect, it'll be December again.
+One day, sooner than you expect, you'll reach the end of your plan year.
 
-When it arrives, don't let the year slide past in a blur of holiday orders and year-end scrambling. Take one last afternoon to close the loop:
+When it arrives, don't let it slide past in a blur of busy-season orders and last-minute scrambling. Take one afternoon to close the loop:
 
 - **Review your numbers.** Fill in the year's actuals on your planner pages. Compare them to your goals and your starting point from Worksheet 2.1.
-- **Read your Letter From December.** How much of it came true? You may be surprised how much did, even if not exactly as you imagined.
+- **Read your Letter From the Future.** How much of it came true? You may be surprised how much did, even if not exactly as you imagined.
 - **Count your wins.** Ten at least. You'll find it easier this year, because you wrote one down every week in your CEO Hour.
 - **Thank your people.** Your team, your customers, your referral partners, your family. Specific, sincere thanks costs nothing and is remembered for years.
 
@@ -291,7 +291,7 @@ This guide can't take that weight away. But it can help you carry it with a plan
 
 You don't need to be perfect this year. You need to be deliberate. Decide what matters. Protect time for it. Look at your numbers. Show up for your weekly hour. Adjust when things change. Rest when you need to.
 
-Do those things, week after week, and next December you'll look back on a year you designed, not one that just happened to you.
+Do those things, week after week, and twelve months from now you'll look back on a year you designed, not one that just happened to you.
 
 Here's to your best year yet.
 

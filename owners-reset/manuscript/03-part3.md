@@ -208,9 +208,9 @@ Feedback is powerful, but not automatically positive. A landmark meta-analysis o
 
 ## Hold a Kickoff Meeting
 
-In January, gather your team (even if it's just you and one contractor on a video call) for a **kickoff meeting**. Share:
+At the start of your plan year, gather your team (even if it's just you and one contractor on a video call) for a **kickoff meeting**. Share:
 
-- What you're proud of from last year, and thanks to specific people
+- What you're proud of from the past year, and thanks to specific people
 - The Big Goal for this year, and why it matters
 - The three pillars, and how each person's work connects to them
 - What's changing (Keep, Kill, Change decisions)
@@ -452,7 +452,7 @@ Copy this page, cut it out, or take a photo of it. Keep it near your desk for th
 
 ## Make Calm Automatic: Your If-Then Plan
 
-Knowing a tool and using it under pressure are two different things. In the moment, stress narrows your thinking, and the last thing you'll remember is the technique you read about in January.
+Knowing a tool and using it under pressure are two different things. In the moment, stress narrows your thinking, and the last thing you'll remember is the technique you read about weeks ago.
 
 The solution is to decide in advance. Psychologists call it an **implementation intention**: a simple if-then plan that links a specific situation to a specific response. "*If* I'm about to call a client about an overdue invoice, *then* I'll do the Two-Sigh Reset first."
 

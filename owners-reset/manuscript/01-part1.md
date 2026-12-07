@@ -36,16 +36,16 @@ How leaders spend their time is linked to results. In a study that tracked the w
 Being busy feels like progress because it's exhausting. But exhaustion isn't evidence of anything. The question isn't "Did I work hard this year?" You did. The question is "Did my hard work build something that will make next year easier?" If the answer is no, the solution isn't more effort. It's more *ownership*.
 :::
 
-## Why January Is Your Biggest Advantage
+## Why a Fresh Start Is Your Biggest Advantage
 
-A fresh calendar is one of the most underrated assets in business. For a few weeks, you have something that will be scarce by March: a clean slate and the mental space to think.
+A fresh start is one of the most underrated assets in business. The first day of a month, a new quarter, your business's anniversary, even an ordinary Monday: each one gives you something that will be scarce a few weeks later, a clean slate and the mental space to think.
 
 ::: science
-Researchers at Wharton call this the **fresh start effect**. Studying Google searches, gym visits, and online goal commitments, Dai, Milkman and Riis (2014) found that people are significantly more likely to take on aspirational goals right after "temporal landmarks" like the start of a new year, month, or week. And resolutions are not doomed: in a six-month study (Norcross, Mrykalo & Blagys, 2002), 46% of people who made New Year's resolutions were still succeeding at six months, compared with just 4% of people who wanted to change but didn't make a resolution.
+Researchers at Wharton call this the **fresh start effect**. Studying Google searches, gym visits, and online goal commitments, Dai, Milkman and Riis (2014) found that people are significantly more likely to take on aspirational goals right after "temporal landmarks": the start of a new week, month, or year, birthdays, and holidays. You don't have to wait for January. Any meaningful date can be your fresh start. And committing to a change works more often than its reputation suggests: in a six-month study (Norcross, Mrykalo & Blagys, 2002), 46% of people who made a formal resolution to change were still succeeding at six months, compared with just 4% of people who wanted to change but never committed.
 :::
 
 
-But resolutions have a reputation for fizzling out, and plenty of them do. Not because people are weak, but because a resolution is often a wish without a system. "Grow the business this year" is a wish. "Have 20 sales conversations a month, tracked every Friday during a one-hour planning block" is a system.
+But fresh starts have a reputation for fizzling out, and plenty of them do. Not because people are weak, but because a fresh start is often a wish without a system. "Grow the business this year" is a wish. "Have 20 sales conversations a month, tracked every Friday during a one-hour planning block" is a system.
 
 This guide is about systems, not wishes. Here are the three questions we'll answer together:
 
@@ -60,7 +60,7 @@ Let's start by finding out where your time and energy actually went.
 
 Think about a typical week last month. Roughly what percentage of your working hours went to each role? (They should add up to 100%.)
 
-| Role | What it includes | % of my week now | % I want by year-end |
+| Role | What it includes | % of my week now | % I want in 12 months |
 |:---|:---|:---:|:---:|
 | **Doer** | Hands-on work, serving customers, making or delivering | | |
 | **Manager** | Scheduling, admin, hiring, fixing problems, chasing money | | |
@@ -122,7 +122,7 @@ Reflection is a performance tool, not navel-gazing. In a field experiment with t
 
 ## Step 1: Gather the Facts
 
-Feelings are important, but they're not a business review. Start with the numbers. If you have an accountant or bookkeeper, ask for last year's profit and loss statement. If your books are a mess (no judgment, that's common), use your bank statements and your best estimates. Approximate numbers beat no numbers.
+Feelings are important, but they're not a business review. Start with the numbers. If you have an accountant or bookkeeper, ask for a profit and loss statement covering the past 12 months. If your books are a mess (no judgment, that's common), use your bank statements and your best estimates. Approximate numbers beat no numbers.
 
 Here's what each number tells you:
 
@@ -130,23 +130,23 @@ Here's what each number tells you:
 - **Gross profit:** Revenue minus the direct costs of delivering your product or service (materials, direct labor, shipping, subcontractors). Divide gross profit by revenue to get your **gross margin**.
 - **Net profit:** What's left after *all* expenses. This is what the business actually earned.
 - **Owner's pay:** What you personally took home, through salary, draws, or distributions. Many owners are shocked by how low this number is relative to the hours they put in.
-- **Cash at year-end:** Money in the bank on December 31. Profit is an opinion; cash is a fact.
+- **Cash in the bank:** Money in the bank at the end of the period. Profit is an opinion; cash is a fact.
 - **Number of customers** and **average sale:** These help you understand *how* your revenue was made, which matters a lot in Chapter 6.
 - **Hours per week** and **weeks off:** The cost side of *your* life.
 
 ::: worksheet
-### Worksheet 2.1: Last Year by the Numbers
+### Worksheet 2.1: The Past 12 Months by the Numbers
 
 Fill in what you can. Estimates are fine; just mark them with a "~".
 
-| Measure | Last year | Year before | Notes |
+| Measure | Past 12 months | 12 months before that | Notes |
 |:---|:---:|:---:|:---|
 | Revenue | | | |
 | Gross profit | | | |
 | Gross margin % | | | |
 | Net profit | | | |
 | Owner's pay (total) | | | |
-| Cash in bank at year-end | | | |
+| Cash in bank at end of period | | | |
 | Number of customers | | | |
 | Average sale | | | |
 | Average hours I worked per week | | | |
@@ -156,7 +156,7 @@ Fill in what you can. Estimates are fine; just mark them with a "~".
 
 {{lines 3}}
 
-**My effective hourly rate** (Owner's pay ÷ total hours worked last year): **\$\_\_\_\_\_\_\_\_\_\_ per hour**
+**My effective hourly rate** (Owner's pay ÷ total hours worked in the past 12 months): **\$\_\_\_\_\_\_\_\_\_\_ per hour**
 :::
 
 That last calculation can sting. If you worked 55 hours a week for 50 weeks (2,750 hours) and paid yourself \$70,000, you earned about \$25 an hour, possibly less than some of the people you employ. That isn't meant to shame you. It's meant to wake you up. That number is the starting point for a better year.
@@ -181,7 +181,7 @@ For each lesson, try to name the *pattern*, not just the event. "That client did
 ::: worksheet
 ### Worksheet 2.2: Ten Wins, Five Lessons
 
-**My ten wins from last year:**
+**My ten wins from the past 12 months:**
 
 {{numlines 10}}
 
@@ -192,18 +192,18 @@ For each lesson, try to name the *pattern*, not just the event. "That client did
 
 ## Step 4: Name the Year
 
-Here's a final exercise that sounds a little silly and works remarkably well. Give last year a title, like a chapter in your business's biography. "The Year We Outgrew the Garage." "The Year I Learned to Say No." "The Year of Too Many Clients and Not Enough Profit."
+Here's a final exercise that sounds a little silly and works remarkably well. Give the past year a title, like a chapter in your business's biography. "The Year We Outgrew the Garage." "The Year I Learned to Say No." "The Year of Too Many Clients and Not Enough Profit."
 
 A title forces you to find the *theme*, and themes reveal what's really been going on beneath the day-to-day noise.
 
 ::: worksheet
 ### Worksheet 2.3: The Story of the Year
 
-**If last year were a chapter in my business's story, its title would be:**
+**If the past year were a chapter in my business's story, its title would be:**
 
 {{lines 1}}
 
-**In one sentence, what really happened last year:**
+**In one sentence, what really happened this past year:**
 
 {{lines 2}}
 
@@ -215,7 +215,7 @@ A title forces you to find the *theme*, and themes reveal what's really been goi
 
 {{lines 2}}
 
-**One person I need to thank for their part in last year** (and when I'll do it):
+**One person I need to thank for their part in the past year** (and when I'll do it):
 
 {{lines 1}}
 :::

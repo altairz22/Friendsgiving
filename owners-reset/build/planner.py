@@ -7,7 +7,7 @@ MONTHS = [
      "Where am I still undercharging, and what's really stopping me from changing it?"),
     ("Finish the Sprint", "It's the last month of your first 90-day sprint. Look at your three priorities and ask what it will take to finish them. Finishing one completely beats finishing three halfway.",
      "What will I be proud to celebrate at my first quarterly review?"),
-    ("Build the Machine", "Spring is a great time to document and delegate. Aim to write up four processes this month (one a week) and hand off at least one recurring task for good.",
+    ("Build the Machine", "Now that your rhythm is set, it's time to document and delegate. Aim to write up four processes this month (one a week) and hand off at least one recurring task for good.",
      "Which task did I do this month that someone else should be doing next month?"),
     ("Customer Love", "Spend this month on your A customers. Call them, thank them, ask what they'd love you to offer, and ask who else they know who'd value your work.",
      "How could I make my best customers feel genuinely appreciated, and what did they teach me?"),
@@ -18,13 +18,13 @@ MONTHS = [
     ("Invest in Your People", "Look at your Team Map. Who's ready for more responsibility? Who needs more support? Hold meaningful one-on-ones and update role scorecards.",
      "Who on my team is ready to grow, and how can I help them do it?"),
     ("Set Up a Strong Finish", "Plan your final sprint early. Look at the gap between where you are and your Big Goal, and decide what the last four months must deliver.",
-     "What has to happen between now and December to make this year a success?"),
-    ("Fill the Pipeline", "Don't let the year-end rush stop your marketing. The pipeline you build now becomes your revenue in the first months of next year.",
+     "What has to happen in the final months of my plan year to make it a success?"),
+    ("Fill the Pipeline", "Don't let a busy season stop your marketing. The pipeline you build now becomes your revenue in the first months of your next plan year.",
      "Which marketing activity brought in my best leads this year, and how can I do more of it?"),
     ("Gratitude", "Thank the people who made this year possible: customers, team, partners, family. Specific, handwritten thanks is rare and remembered.",
      "Who made the biggest difference to my year, and have I told them?"),
-    ("Review and Celebrate", "Close the loop with Chapter 14. Fill in your year's numbers, reread your Letter From December, count your wins, and celebrate properly.",
-     "What will I carry into next year, and what will I leave behind?"),
+    ("Review and Celebrate", "Close the loop with Chapter 14. Fill in your year's numbers, reread your Letter From the Future, count your wins, and celebrate properly.",
+     "What will I carry into my next plan year, and what will I leave behind?"),
 ]
 
 NUMBERS = ["Revenue", "Gross profit", "Owner's pay", "New customers", "Cash at month-end", "My key lead measure"]
@@ -44,7 +44,7 @@ def print_md():
            "Treat them as a gentle nudge, not a rule.\n",
            "::: {.planner .month}\n### Year at a Glance\n\n**My Big Goal:**\n\n{{lines 2}}\n\n"
            "**My Owner's Number:** \\$\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ **Weeks off this year:** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n"
-           "| | My three pillars | Done looks like by year-end |\n|:---:|:---|:---|\n| 1 | | |\n| 2 | | |\n| 3 | | |\n\n"
+           "| | My three pillars | Done looks like in 12 months |\n|:---:|:---|:---|\n| 1 | | |\n| 2 | | |\n| 3 | | |\n\n"
            "| Sprint | Dates | Theme or focus |\n|:---:|:---|:---|\n| Q1 | | |\n| Q2 | | |\n| Q3 | | |\n| Q4 | | |\n\n"
            "**My Weekly CEO Hour:** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ **My Monthly Review:** \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n:::\n"]
     for i, (theme, coach, q) in enumerate(MONTHS, 1):
@@ -99,7 +99,7 @@ def print_md():
 """)
         if i % 3 == 0:
             qn = i // 3
-            nxt = ("Next sprint priorities" if qn < 4 else "Ideas to carry into next year")
+            nxt = ("Next sprint priorities" if qn < 4 else "Ideas to carry into my next plan year")
             out.append(f"""
 ::: {{.planner .quarter}}
 ### Quarterly Review: Q{qn}

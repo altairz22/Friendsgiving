@@ -1,8 +1,8 @@
 #* Before We Begin
 
-Every January, millions of people make resolutions. Most of them are about the gym. Yours, if you're holding this guide, is probably bigger and messier: you want your business to work better, and you want it to stop eating your life.
+Every business owner eventually hits a moment that says *something has to change*. Maybe it's the start of a new quarter or your business's anniversary. Maybe it's a brutal month, or a quiet Sunday night when you realize you can't keep running like this. If you're holding this guide, your version is probably bigger and messier than a gym resolution: you want your business to work better, and you want it to stop eating your life.
 
-Maybe last year was your best year ever and you're quietly worried you can't repeat it. Maybe it was a grind that left you with more revenue and somehow *less* money. Maybe you spent twelve months answering every email, fixing every problem, and telling yourself, "I'll get to the big stuff next month." (Next month never came. It never does on its own.)
+Maybe the past year was your best ever and you're quietly worried you can't repeat it. Maybe it was a grind that left you with more revenue and somehow *less* money. Maybe you spent twelve months answering every email, fixing every problem, and telling yourself, "I'll get to the big stuff next month." (Next month never came. It never does on its own.)
 
 Here is a pattern you'll notice once you start looking for it: the owners who have great years are rarely smarter, luckier, or harder-working than the ones who don't. They're more **deliberate**. They decide what matters. They measure it. They protect time for it. And when things drift, which they always do, they notice early and correct course.
 
@@ -40,7 +40,9 @@ By the time you finish, you will have:
 
 **The Owner's Planner.** Twelve monthly planning spreads, four quarterly reviews, and a Weekly CEO Hour template to use all year.
 
-This guide is **undated**. Start in January, on your business's anniversary, at the start of your fiscal year, or on any Monday you decide enough is enough. "Month 1" is whenever you begin.
+This guide is **undated**, and it works any time of year. Start on the first of a month, at the start of a quarter or your fiscal year, on your business's anniversary, or on any Monday you decide enough is enough. "Month 1" is whenever you begin.
+
+When this guide talks about **"the year ahead"** or your **"plan year,"** it means the twelve months starting the day you begin. When it talks about **"the past year,"** it means the twelve months before that.
 
 ## The Reset Weekend
 
@@ -58,13 +60,13 @@ The best way to use this guide is to give it one focused weekend. Here's a sugge
 Can't find a whole weekend? Do one part per week for four weeks. The order matters more than the speed.
 
 ::: tryit
-**Short on time today? Start with the one-hour version.** Fill in Worksheet 2.1 (Last Year by the Numbers), Worksheet 5.1 (My Big Goal), and Worksheet 12.2 (My Owner's Scorecard), then book your Weekly CEO Hour. That alone puts you ahead of most owners. Come back for the rest when you can.
+**Short on time today? Start with the one-hour version.** Fill in Worksheet 2.1 (The Past 12 Months by the Numbers), Worksheet 5.1 (My Big Goal), and Worksheet 12.2 (My Owner's Scorecard), then book your Weekly CEO Hour. That alone puts you ahead of most owners. Come back for the rest when you can.
 :::
 
 ## What You'll Need
 
 - A pen you like writing with
-- Last year's numbers: a profit and loss statement if you have one, or bank statements if you don't
+- Your numbers for the past 12 months: a profit and loss statement if you have one, or bank statements if you don't
 - Your calendar
 - Two or three uninterrupted blocks of time (phone in another room)
 - Honesty. Nobody else has to see your answers.

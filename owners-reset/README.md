@@ -1,6 +1,6 @@
 # The Owner's Reset — KDP book package
 
-A New Year coaching guide + workbook for business owners, ready for Amazon KDP (paperback + Kindle).
+A research-backed, undated coaching guide + workbook for business owners, ready for Amazon KDP (paperback + Kindle).
 
 - `dist/` — upload-ready files (print PDF, cover PDF, Kindle EPUB, eBook cover JPG, editable DOCX)
 - `KDP-LISTING-KIT.md` — title, description, keywords, categories, pricing, AI disclosure, upload checklist

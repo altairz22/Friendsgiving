@@ -6,7 +6,7 @@ Meet **Maya**, owner of a heating and air conditioning company with six employee
 
 ## Maya's Year in Review (from Worksheet 2.1)
 
-| Measure | Last year | Year before |
+| Measure | Past 12 months | 12 months before that |
 |:---|:---:|:---:|
 | Revenue | \$1,120,000 | \$960,000 |
 | Gross margin % | 38% | 41% |
@@ -29,13 +29,13 @@ Maya calculated she needed **\$115,000** a year to live well, save, and stop wor
 
 ## Her Big Goal (from Worksheet 5.1)
 
-> **Pay myself \$115,000 and reach \$120,000 in net profit, while working no more than 45 hours a week, by December 31.**
+> **Pay myself \$115,000 and reach \$120,000 in net profit, while working no more than 45 hours a week, within 12 months.**
 
-It passed all five parts of the Clear Goal Test. Her first step: review repair pricing by January 15.
+It passed all five parts of the Clear Goal Test. Her first step: review repair pricing within two weeks.
 
 ## Her Three Pillars (from Worksheet 5.2)
 
-| | Pillar | Done looks like by December | Weekly lead measure |
+| | Pillar | Done looks like in 12 months | Weekly lead measure |
 |:---:|:---|:---|:---|
 | 1 | **Profit & Pricing** | Gross margin back above 42% | Jobs quoted at new pricing |
 | 2 | **Recurring Revenue** | 400 active maintenance members (from 260) | Membership offers made on service calls |
