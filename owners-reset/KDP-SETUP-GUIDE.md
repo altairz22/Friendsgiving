@@ -65,7 +65,7 @@ Go to **Bookshelf**, then **+ Create**, then **Paperback**. KDP walks you throug
 
 Click **Save and Continue**.
 
-> **About the author name:** the book files have no author name printed on them. The pen name only shows on your Amazon product page. If KDP's review ever asks for the cover and the Author field to match, ask Claude to add "Morgan Ellis" and it will add it to the cover, spine and title page in a few minutes. You'd then re-upload the two files.
+> **About the author name:** the cover, spine and title page say **Morgan Ellis**, so type it exactly like that (same spelling, no middle initial) so the cover and the form match.
 
 ### Tab 2: Paperback Content
 1. **ISBN:** choose **Get a free KDP ISBN**, then **Assign ISBN**. KDP prints it on the barcode for you.
@@ -142,5 +142,5 @@ On your Bookshelf, find the paperback and click **+ Create Kindle eBook**. KDP c
 |---|---|
 | "Cover doesn't fit / spine width wrong" | Tell Claude the page count KDP shows; it will rebuild the cover |
 | "Text or images outside margins" | Shouldn't happen. If it does, send Claude a screenshot and the page number |
-| "Metadata doesn't match cover" | Tell Claude your pen name; it will add it to the cover and title page |
+| "Metadata doesn't match cover" | Make sure the Author field says exactly `Morgan Ellis` and the title/subtitle match section 2 of the Listing Kit |
 | "Account information incomplete" | Finish the tax interview and the bank details in **Your Account** |

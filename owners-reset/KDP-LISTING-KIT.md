@@ -2,7 +2,7 @@
 
 Everything you need to fill in the Amazon KDP forms, in the order KDP asks for it.
 
-> **Author name:** you're publishing under the pen name **Morgan Ellis**. It goes only in KDP's Author field. The book files themselves carry no author name, so your real name appears nowhere. If KDP's review ever asks for the name on the cover to match, set `AUTHOR = "Morgan Ellis"` in `build/config.py` and rebuild (or ask Claude), then re-upload the files. For the account setup itself, see `KDP-SETUP-GUIDE.md`.
+> **Author name:** the book is published under the pen name **Morgan Ellis**. It appears on the front cover, spine and title page, and must be typed exactly the same in KDP's Author field. Your real name appears nowhere. For the account setup itself, see `KDP-SETUP-GUIDE.md`.
 
 ---
 
