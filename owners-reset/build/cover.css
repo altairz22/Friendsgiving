@@ -21,7 +21,7 @@ body { background: #f2ebde; }
 .back li::marker { color: #c4583a; }
 .back strong { font-weight: 650; }
 .b-hook { font-family: 'BookDisplay'; font-weight: 720; font-size: 28pt; line-height: 1.08; margin-bottom: .55em !important; letter-spacing: -.01em; }
-.b-tag { position: absolute; font-family: 'BookSans'; font-weight: 600; font-size: 13pt; line-height: 1.5; letter-spacing: .01em; color: #f2ebde; }
+.b-tag { position: absolute; font-family: 'BookSerif'; font-style: normal; font-weight: 600; font-size: 13.5pt; line-height: 1.5; color: #f2ebde; }
 .barcode-zone { position: absolute; width: 2.2in; height: 1.4in; background: #fff; }
 
 /* spine */
