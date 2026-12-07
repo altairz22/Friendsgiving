@@ -2,7 +2,7 @@
 
 Everything you need to fill in the Amazon KDP forms, in the order KDP asks for it.
 
-> **Before you upload:** the files currently say **[AUTHOR NAME]**. KDP rejects books with placeholder text, so set your real name or pen name in `build/config.py` and rebuild (or ask Claude to do it). The author name must match exactly on the cover, the interior, and the KDP form.
+> **Author name:** you're publishing under the pen name **Morgan Ellis**. It goes only in KDP's Author field. The book files themselves carry no author name, so your real name appears nowhere. If KDP's review ever asks for the name on the cover to match, set `AUTHOR = "Morgan Ellis"` in `build/config.py` and rebuild (or ask Claude), then re-upload the files. For the account setup itself, see `KDP-SETUP-GUIDE.md`.
 
 ---
 
@@ -24,7 +24,7 @@ Everything you need to fill in the Amazon KDP forms, in the order KDP asks for i
   - Title and subtitle together are about 82 characters, well under KDP's 200 limit, and they match the cover text.
 - **Series:** leave blank
 - **Edition number:** leave blank (or 1)
-- **Author:** your name or pen name (must match the cover)
+- **Author:** Morgan Ellis (first name `Morgan`, last name `Ellis`), your pen name
 - **Description:** paste the HTML in section 3
 - **Publishing rights:** "I own the copyright and I hold the necessary publishing rights"
 - **Primary audience:** sexually explicit content = No; reading age can be left blank (adult)
@@ -133,7 +133,8 @@ If KDP's previewer reports a different page count, tell Claude the number and it
 
 ## 9. Final checklist before you hit Publish
 
-- [ ] Author name set in `build/config.py` and the book rebuilt (no "[AUTHOR NAME]" anywhere)
+- [ ] KDP account fully set up: author/publisher info, bank details and tax interview (see `KDP-SETUP-GUIDE.md`)
+- [ ] Author field on KDP set to **Morgan Ellis**
 - [ ] Spot-check a few of the research claims against the Notes & Sources (the citations were verified via web searches of abstracts and summaries; if you want extra certainty, look up any study that matters to you)
 - [ ] Read the whole book once. Put it in your own voice where you can, and add your own stories if you have them. That makes it stronger and more authentically yours.
 - [ ] Title and subtitle entered exactly as in section 2

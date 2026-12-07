@@ -2,7 +2,7 @@
 TITLE = "The Owner's Reset"
 SUBTITLE = "A Research-Backed Coaching Guide and Workbook for Business Owners"
 TAGLINE = "Plan your best year. Grow your profit. Get your time back."
-AUTHOR = "[AUTHOR NAME]"          # <- your real name or pen name (must match KDP exactly)
+AUTHOR = ""   # optional: leave empty to keep your name off the book. If you add one, it must match the KDP Author field exactly.
 COPYRIGHT_YEAR = "2026"
 AUTHOR_BIO = ""                   # optional "About the Author" paragraph; left out of the book if empty
 ISBN = ""                         # optional; leave empty if using KDP's free ISBN (KDP prints it on the barcode)

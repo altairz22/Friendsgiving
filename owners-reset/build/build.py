@@ -163,8 +163,13 @@ def toc_html(toc, pages):
     return "\n".join(rows)
 
 
+def copyright_line():
+    return f"Copyright © {C.COPYRIGHT_YEAR} {C.AUTHOR}." if C.AUTHOR.strip() else f"Copyright © {C.COPYRIGHT_YEAR}."
+
+
 def front_matter_html():
     a = html.escape(C.AUTHOR)
+    author_p = f'<p class="tp-author">{a}</p>' if C.AUTHOR.strip() else ''
     isbn = f"<p>ISBN: {html.escape(C.ISBN)}</p>" if C.ISBN else ""
     return f"""
 <section class="title-page">
@@ -173,13 +178,13 @@ def front_matter_html():
   <div class="tp-rule"></div>
   <p class="tp-sub">A Research-Backed Coaching Guide<br>and Workbook for Business Owners</p>
   <div class="tp-mark"><svg viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg"><circle cx="150" cy="62" r="46" fill="#222"/><rect x="0" y="62" width="300" height="18" fill="#fff"/><rect x="0" y="61" width="300" height="2.4" fill="#222"/><rect x="104" y="69" width="92" height="3" rx="1.5" fill="#222"/><rect x="122" y="76" width="56" height="3" rx="1.5" fill="#222"/></svg></div>
-  <p class="tp-author">{a}</p>
+  {author_p}
 </section>
 <section class="copyright-page">
   <div class="cp-inner">
   <p><strong>{html.escape(C.TITLE)}</strong><br>{html.escape(C.SUBTITLE)}</p>
-  <p>Copyright © {C.COPYRIGHT_YEAR} {a}. All rights reserved.</p>
-  <p>No part of this book may be reproduced, stored, or transmitted in any form or by any means without written permission from the author, except for brief quotations in reviews. Purchasers may photocopy the worksheets and planner pages for their own personal business use.</p>
+  <p>{html.escape(copyright_line())} All rights reserved.</p>
+  <p>No part of this book may be reproduced, stored, or transmitted in any form or by any means without written permission from the publisher, except for brief quotations in reviews. Purchasers may photocopy the worksheets and planner pages for their own personal business use.</p>
   {isbn}
   <p><strong>Disclaimer.</strong> This book provides general educational information and coaching exercises for business owners. It is not legal, tax, accounting, financial, medical, or mental health advice. Every business is different; consult qualified professionals about your specific situation before making decisions. The author makes no guarantee of any particular business or financial result. Results depend on many factors, including your effort, market, and circumstances.</p>
   <p>The owner stories and examples in this book are illustrative composites. Names and details are fictional, and any resemblance to actual persons or businesses is coincidental.</p>
@@ -297,9 +302,9 @@ def build_epub(cover_jpg):
 
 **{C.TITLE}: {C.SUBTITLE}**
 
-Copyright © {C.COPYRIGHT_YEAR} {C.AUTHOR}. All rights reserved.
+{copyright_line()} All rights reserved.
 
-No part of this book may be reproduced, stored, or transmitted in any form or by any means without written permission from the author, except for brief quotations in reviews.
+No part of this book may be reproduced, stored, or transmitted in any form or by any means without written permission from the publisher, except for brief quotations in reviews.
 
 **Disclaimer.** This book provides general educational information and coaching exercises for business owners. It is not legal, tax, accounting, financial, medical, or mental health advice. Every business is different; consult qualified professionals about your specific situation before making decisions. The author makes no guarantee of any particular business or financial result.
 
@@ -309,7 +314,8 @@ The owner stories and examples in this book are illustrative composites. Names a
     meta = os.path.join(WORK, "epub-meta.yaml")
     open(meta, "w").write(
         f"---\ntitle:\n- type: main\n  text: {json.dumps(C.TITLE)}\n- type: subtitle\n  text: {json.dumps(C.SUBTITLE)}\n"
-        f"creator:\n- role: author\n  text: {json.dumps(C.AUTHOR)}\nlang: en-US\nrights: {json.dumps('Copyright © ' + C.COPYRIGHT_YEAR + ' ' + C.AUTHOR)}\n---\n")
+        + (f"creator:\n- role: author\n  text: {json.dumps(C.AUTHOR)}\n" if C.AUTHOR.strip() else "")
+        + f"lang: en-US\nrights: {json.dumps(copyright_line())}\n---\n")
     out = os.path.join(DIST, f"{SLUG}-kindle.epub")
     pandoc(["-f", "markdown+fenced_divs+pipe_tables+task_lists+smart", "-t", "epub3", "-o", out,
             "--metadata-file", meta, "--toc", "--toc-depth=1", "--split-level=1",
@@ -348,10 +354,10 @@ def build_docx():
     head = f"""---
 title: {json.dumps(C.TITLE)}
 subtitle: {json.dumps(C.SUBTITLE)}
-author: {json.dumps(C.AUTHOR)}
+{('author: ' + json.dumps(C.AUTHOR)) if C.AUTHOR.strip() else ''}
 ---
 
-Copyright © {C.COPYRIGHT_YEAR} {C.AUTHOR}. All rights reserved. Purchasers may photocopy the worksheets and planner pages for their own personal business use.
+{copyright_line()} All rights reserved. Purchasers may photocopy the worksheets and planner pages for their own personal business use.
 
 **Disclaimer.** This book provides general educational information and coaching exercises for business owners. It is not legal, tax, accounting, financial, medical, or mental health advice. Consult qualified professionals about your specific situation. The owner stories and examples are illustrative composites; names and details are fictional.
 
@@ -395,7 +401,7 @@ def front_face_html(x, y, w, h):
   <div class="f-title"><span class="t1">The Owner&rsquo;s</span><span class="t2">Reset</span></div>
   <div class="f-rule"></div>
   <div class="f-sub">A Research-Backed Coaching Guide<br>and Workbook for Business Owners</div>
-  <div class="f-author" style="top:{hz + (h - hz) * .62:.3f}in">{html.escape(C.AUTHOR)}</div>
+  {f'<div class="f-author" style="top:{hz + (h - hz) * .62:.3f}in">{html.escape(C.AUTHOR)}</div>' if C.AUTHOR.strip() else f'<div class="f-tag" style="top:{hz + (h - hz) * .62:.3f}in">{html.escape(C.TAGLINE)}</div>'}
 </div>"""
 
 
@@ -447,7 +453,8 @@ def build_paperback_cover(page_count, worksheets):
     if pc > 79:
         spine_html = (f'<div class="spine" style="left:{b + C.TRIM_W}in;width:{spine}in;top:0;height:{hz}in">'
                       f'<div class="spine-text"><span class="s-title">The Owner&rsquo;s Reset</span>'
-                      f'<span class="s-author">{html.escape(C.AUTHOR)}</span></div></div>')
+                      + (f'<span class="s-author">{html.escape(C.AUTHOR)}</span>' if C.AUTHOR.strip() else '')
+                      + '</div></div>')
     back = (f'<div class="back" style="left:{b + 0.7}in;top:{b + 0.7}in;width:{C.TRIM_W - 1.4}in">'
             + BACK_COPY.format(ws=worksheets) + "</div>"
             + f'<div class="b-tag" style="left:{b + 0.7}in;top:{hz + 0.55}in;width:{C.TRIM_W - 3.6}in">'
