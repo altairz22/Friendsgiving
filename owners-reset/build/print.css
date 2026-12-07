@@ -23,7 +23,7 @@ em { font-style: italic; }
 /* ---------- front matter ---------- */
 .title-page, .copyright-page, .toc-page { page: front; }
 .title-page { box-sizing: border-box; height: 9.2in; display: flex; flex-direction: column; align-items: flex-start; text-align: left; break-after: page; padding-top: .4in; }
-.tp-kicker { font-family: 'BookSerif'; font-style: italic; font-size: 13pt; color: #444; margin: 0 0 .12in; }
+.tp-kicker { font-family: 'BookSans'; font-weight: 600; text-transform: uppercase; letter-spacing: .2em; font-size: 9.5pt; color: #444; margin: 0 0 .18in; }
 .tp-title { font-family: 'BookDisplay'; margin: 0; display: flex; flex-direction: column; line-height: .88; }
 .tp-title span { font-size: 40pt; font-weight: 640; letter-spacing: -.015em; }
 .tp-title span.big { font-size: 104pt; font-weight: 800; letter-spacing: -.03em; margin-left: -.03em; }
