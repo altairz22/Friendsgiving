@@ -33,34 +33,34 @@ Everything you need to fill in the Amazon KDP forms, in the order KDP asks for i
 
 ## 3. Book description (copy into KDP's description box)
 
-About 2,600 characters including the formatting tags, under KDP's 4,000 limit. It uses only the basic tags KDP supports.
+About 2,700 characters including the formatting tags, under KDP's 4,000 limit. It uses only the basic tags KDP supports. In KDP, click **Source** first, paste this in, then click **Source** again to see it formatted.
 
 ```html
-<h4><b>Your business grew. So did your hours. This is the year that changes.</b></h4>
-<p>You didn't start a business to become its most overworked employee. Yet for many owners, every year looks the same: busy, reactive, and over before the big plans ever get started.</p>
-<p><i>The Owner's Reset</i> is a practical, research-backed coaching guide and workbook that walks you, step by step, through a deliberate business year, starting with one focused planning weekend. It's written for owners of established small businesses who are ready to stop running on fumes and start running the business on purpose.</p>
-<p>Every major recommendation is grounded in published research from psychology, management, and behavioral economics, explained in plain English, with full sources at the back of the book.</p>
+<h4><b>Your business grew. So did your hours. Here's how to take both back.</b></h4>
+<p>You didn't start a business to become its most overworked employee. Yet for many small business owners, every year looks the same: busy, reactive, and over before the big plans ever get started.</p>
+<p><i>The Owner's Reset</i> is a research-backed coaching guide and business planning workbook for owners of established small businesses. In one focused planning weekend, you'll review your numbers, choose one clear goal, and build a simple plan to grow your profit and work fewer hours. Then the 90-day sprints and the undated planner help you follow through all year.</p>
+<p>Every major recommendation is grounded in published research from psychology, management, and behavioral economics. It's explained in plain English, with full sources at the back of the book.</p>
 <p><b>Inside, you'll learn how to:</b></p>
 <ul>
-<li><b>Look back honestly</b> with a numbers-based year-in-review, so you plan from facts, not feelings</li>
+<li><b>Review your year honestly</b> with a numbers-based business review, so you plan from facts, not feelings</li>
 <li><b>Keep, kill, or change</b> the products, customers, and habits quietly draining your profit</li>
-<li><b>Choose one Big Goal</b> and three pillars that make it real, then track the weekly activities that drive it</li>
+<li><b>Set one Big Goal</b> and three pillars that make it real, then track the weekly actions that drive it</li>
 <li><b>Pull the four growth levers</b> and see how four 10% improvements can add up to 46% more revenue</li>
 <li><b>Price with confidence</b> and pay yourself on purpose</li>
 <li><b>Build a simple marketing rhythm</b> you can keep, even in your busiest season</li>
-<li><b>Get out of the weeds</b> with the Delegation Ladder and the 30-minute process method</li>
-<li><b>Stay calm under pressure</b> with the Calm Owner's Toolkit: ten science-based tools for ten hard business moments, from payroll panic to the 2 a.m. worry spiral</li>
-<li><b>Execute all year</b> with a 30-Day Kickoff, 90-day sprints, and the one-hour weekly habit that ties it all together</li>
+<li><b>Get out of the weeds</b> with the Delegation Ladder and simple systems your team can run</li>
+<li><b>Manage stress and avoid burnout</b> with the Calm Owner's Toolkit: ten science-based tools for hard business moments, from payroll panic to the 2 a.m. worry spiral</li>
+<li><b>Execute all year</b> with a 30-Day Kickoff, 90-day sprints, and a one-hour weekly CEO habit</li>
 </ul>
-<p><b>What makes this guide different:</b></p>
+<p><b>What makes this business planner different:</b></p>
 <ul>
-<li><b>29 hands-on worksheets</b>, not just ideas</li>
+<li><b>29 hands-on worksheets</b> you can photocopy and reuse for your own business</li>
 <li><b>"What the Research Says" boxes</b> in every chapter, plus full notes and sources</li>
 <li><b>A fully worked example plan</b>, so you can see what good answers look like</li>
-<li><b>An undated 12-month planner</b> with monthly plan and review pages plus quarterly reviews. Start any month of the year.</li>
-<li><b>A "Reset Weekend" schedule</b> and a one-hour quick-start for busy owners</li>
+<li><b>An undated 12-month planner</b> with monthly and quarterly reviews. Start any month of the year.</li>
+<li><b>A one-hour quick-start</b> for owners who are short on time</li>
 </ul>
-<p>Whether you run a bakery, a contracting company, an agency, a salon, or a consulting practice, this is your plan for a year you design, not one that just happens to you.</p>
+<p>Whether you run a bakery, a contracting company, an agency, a salon, a shop, or a consulting practice, this is your plan for a year you design, not one that just happens to you.</p>
 <p><b>Plan your best year. Grow your profit. Get your time back.</b></p>
 ```
 
