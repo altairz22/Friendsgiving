@@ -296,6 +296,25 @@ def find_pages(pdf, toc):
 
 
 # ---------------------------------------------------------------- EPUB
+
+def add_cover_alt(epub):
+    """Give the eBook cover image alt text (KDP accessibility: all informative images described)."""
+    import zipfile, shutil
+    by = f", by {C.AUTHOR}" if C.AUTHOR.strip() else ""
+    alt = html.escape(f"Book cover: {C.TITLE}, {C.SUBTITLE}{by}. An orange sun setting over a dark navy sea.", quote=True)
+    tmp = epub + ".tmp"
+    with zipfile.ZipFile(epub) as zin, zipfile.ZipFile(tmp, "w") as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename.endswith("cover.xhtml"):
+                t = data.decode("utf-8")
+                t = t.replace('preserveAspectRatio="xMidYMid">',
+                              f'preserveAspectRatio="xMidYMid" role="img" aria-label="{alt}">\n<title>{alt}</title>', 1)
+                assert "aria-label" in t, "cover alt text not inserted"
+                data = t.encode("utf-8")
+            zout.writestr(item, data, compress_type=zipfile.ZIP_STORED if item.filename == "mimetype" else zipfile.ZIP_DEFLATED)
+    shutil.move(tmp, epub)
+
 def build_epub(cover_jpg):
     src, _ = preprocess(read_manuscript("ebook"), "ebook")
     front = f"""# Copyright {{.unnumbered}}
@@ -322,6 +341,7 @@ The owner stories and examples in this book are illustrative composites. Names a
             "--css", os.path.join(HERE, "epub.css"), "--epub-cover-image", cover_jpg,
             "--epub-embed-font", os.path.join(FONTS, "static", "Fraunces-Bold.ttf"),
             "--epub-title-page=true"], front + src)
+    add_cover_alt(out)
     print(f"EPUB -> {out}")
     return out
 
