@@ -458,8 +458,7 @@ def build_paperback_cover(page_count, worksheets):
     back = (f'<div class="back" style="left:{b + 0.7}in;top:{b + 0.7}in;width:{C.TRIM_W - 1.4}in">'
             + BACK_COPY.format(ws=worksheets) + "</div>"
             + f'<div class="b-tag" style="left:{b + 0.7}in;top:{hz + 0.55}in;width:{C.TRIM_W - 3.6}in">'
-              f'Plan your best year.<br>Grow your profit.<br>Get your time back.</div>'
-            + f'<div class="barcode-zone" style="left:{b + C.TRIM_W - 0.35 - 2.2}in;top:{b + C.TRIM_H - 0.35 - 1.4}in"></div>')
+              f'Plan your best year.<br>Grow your profit.<br>Get your time back.</div>')  # no barcode box: KDP adds its own white box and barcode at the lower right
     doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{font_face_css()}{css}
 @page {{ size: {W}in {H}in; margin: 0; }}
 html,body{{margin:0;}}</style></head><body>

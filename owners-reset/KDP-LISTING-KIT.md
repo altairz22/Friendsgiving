@@ -113,7 +113,7 @@ The interior meets KDP's specs:
 - Smallest text is 7.5pt (KDP's minimum is 7pt)
 - No more than 4 blank pages in a row anywhere; no bleed objects
 - **Cover size:** 17.552" × 11.25", from 0.125" bleed + 8.5" back + 0.3018" spine + 8.5" front + 0.125" bleed. The spine is 134 pages × 0.002252" for white paper, and the spine text is allowed because the book is over 79 pages.
-- **Barcode:** a clear white box is reserved at the lower right of the back cover, and KDP prints the barcode there.
+- **Barcode:** the lower right of the back cover is left empty, and KDP adds its own white box with the barcode there automatically.
 
 If KDP's previewer reports a different page count, tell Claude the number and it will regenerate the cover with the matching spine width.
 
